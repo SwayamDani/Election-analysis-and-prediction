@@ -72,18 +72,42 @@ ROADMAP_MODULES = {
             17: "Victory Timeline & Phase-wise Battle Plan",
             18: "Victory Metrics & Battle Contingency Operations"
         }
+    },
+    "digital_warfare_ecosystem": {
+        "slides": [19, 20, 21, 22],
+        "headers": {
+            19: "Social Media Intelligence & Platform Strategy",
+            20: "Influencer Ecosystem & Community Mobilization",
+            21: "Viral Content & Hashtag Warfare Strategy",
+            22: "Digital Analytics & Social Listening Operations"
+        }
+    },
+    "micro_targeting_campaigns": {
+        "slides": [23, 24, 25, 26],
+        "headers": {
+            23: "Demographic-Specific Social Campaigns",
+            24: "Regional Language & Cultural Content Strategy",
+            25: "Opposition Counter-Narrative Digital Operations",
+            26: "Crisis Management & Rapid Response Digital Protocols"
+        }
     }
+
 }
 
 # Token limits for different components
 TOKEN_LIMITS = {
-    "web_search_content": 800,      # Increased for Ollama
-    "historical_analysis": 500,     # Increased for better models
-    "sentiment_analysis": 400,      # Increased for better models
-    "events_analysis": 400,         # Increased for better models
-    "demographic_analysis": 400,    # Increased for better models
-    "slide_generation": 1200,       # Increased for better output
-    "context_buffer": 500           # Safety buffer
+    "web_search_content": 800,      
+    "historical_analysis": 500,     
+    "sentiment_analysis": 400,      
+    "events_analysis": 400,         
+    "demographic_analysis": 400,    
+    "slide_generation": 2000,       
+    "context_buffer": 500,
+    "social_media_analysis": 600,
+    "influencer_analysis": 500,
+    "hashtag_analysis": 400,
+    "campaign_analysis": 500,
+    "audience_analysis": 500        
 }
 
 class OllamaRoadmapEngine:
@@ -285,6 +309,22 @@ class OllamaRoadmapEngine:
             )
         ''')
         
+        # Social media analytics tracking table
+        cursor.execute('''
+            CREATE TABLE IF NOT EXISTS social_media_analytics (
+                id INTEGER PRIMARY KEY,
+                party TEXT,
+                election TEXT,
+                state TEXT,
+                category TEXT,
+                influencers_found INTEGER,
+                hashtags_found INTEGER,
+                campaigns_generated INTEGER,
+                analysis_quality TEXT,
+                created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+            )
+        ''')
+        
         conn.commit()
         conn.close()
 
@@ -303,58 +343,66 @@ Ground Sentiment: {ground_sentiment}
 Regional Issues: {regional_issues}
 Opposition Activities: {opposition_activities}
 
+SOCIAL MEDIA INTELLIGENCE BRIEFING:
+Social Media Strategy: {social_media_strategy}
+Influencer Intelligence: {influencer_intelligence}
+Hashtag Trends: {hashtag_trends}
+Target Audience Analysis: {target_audience_analysis}
+Social Campaigns: {social_campaigns}
+Platform Analytics: {platform_analytics}
+
 TACTICAL REFERENCE:
 {sample_text}
 
-MISSION: Create ultra-detailed tactical execution plan for "{header}" - {party}'s {election} campaign {scope} based on CURRENT political climate.
+MISSION: Create ultra-detailed tactical execution plan for "{header}" - {party}'s {election} campaign {scope} based on CURRENT political climate and SOCIAL MEDIA intelligence.
 
 EXECUTION REQUIREMENTS:
 - 1500-2000 words with granular tactical details based on RECENT developments
 - Address CURRENT controversies with specific response strategies
 - Include branded initiatives with memorable names and detailed implementation
-- Create specific apps, events, programs with budgets and timelines
+- INCORPORATE social media strategies, influencer collaborations, and hashtag campaigns
+- You can suggest creating specific apps, events, programs, social media campaigns with timelines
 - Respond to LATEST opposition activities with counter-strategies
 - Provide micro-level caste/community strategies with vote-share targets
-- Add detailed budget breakdowns with cost-per-activity estimates
-- Include day-by-day implementation schedules
+- Include SOCIAL MEDIA execution schedules and influencer engagement plans
 - War room operational procedures with roles and responsibilities
 - Risk mitigation with specific contingency triggers
-- Success metrics with precise measurement methods
+- Success metrics with precise measurement methods including SOCIAL MEDIA KPIs
 
 FORMAT STRUCTURE:
 **{header}**
 
 **Current Political Context & Opportunity Assessment**
-[3-4 sentences on current developments and strategic implications]
+[1-2 sentences on current developments and strategic implications]
 
 **Tactical Execution Framework**
-[Detailed operational plan with specific branded initiatives]
+[Detailed operational plan with specific branded initiatives including SOCIAL MEDIA campaigns]
+
+**Social Media Strategy Implementation**
+[Detailed influencer collaboration, hashtag campaigns, platform-specific strategies]
 
 **Micro-Implementation Strategy**
-[Granular execution details with specific roles, costs, and timelines]
+[Granular execution details with specific roles, costs, timelines, and SOCIAL MEDIA schedules]
 
 **Opposition Counter-Strategy** 
-[Specific responses to current opposition activities and threats]
+[Specific responses to current opposition activities and threats including DIGITAL warfare]
 
 **Community Micro-Targeting**
-[Caste/community specific strategies with vote-share projections]
-
-**Budget Breakdown & Resource Allocation**
-[Detailed cost estimates with line-item budgets]
+[Caste/community specific strategies with vote-share projections and SOCIAL MEDIA targeting]
 
 **Daily Implementation Schedule**
-[Day-by-day execution plan with milestones]
+[Day-by-day execution plan with milestones including SOCIAL MEDIA calendar]
 
 **War Room Operations & Monitoring**
-[Real-time tracking systems and adjustment protocols]
+[Real-time tracking systems and adjustment protocols including SOCIAL MEDIA monitoring]
 
 **Success Metrics & Performance Tracking**
-[Specific KPIs with measurement methodology and trigger points]
+[Specific KPIs with measurement methodology and trigger points including SOCIAL MEDIA analytics]
 
 **Risk Mitigation & Contingency Plans**
-[Threat assessment with specific response protocols]
+[Threat assessment with specific response protocols including SOCIAL MEDIA crisis management]
 
-[Begin ultra-comprehensive tactical analysis with professional consultant-level detail]"""
+[Begin ultra-comprehensive tactical analysis with professional consultant-level detail including comprehensive social media strategy]"""
         
         self.slide_prompt = PromptTemplate(
             template=slide_template,
@@ -362,7 +410,9 @@ FORMAT STRUCTURE:
                 "recent_developments", "current_controversies", "electoral_dynamics", 
                 "policy_announcements", "ground_sentiment", "regional_issues", 
                 "opposition_activities", "demographic_intelligence", "education_sentiment",
-                "media_landscape", "sample_text", "header", 
+                "media_landscape", "social_media_strategy", "influencer_intelligence",
+                "hashtag_trends", "target_audience_analysis", "social_campaigns", 
+                "platform_analytics", "sample_text", "header", 
                 "party", "election", "scope"
             ]
         )
@@ -540,13 +590,58 @@ Provide ultra-detailed tactical intelligence analysis (600-800 words) with speci
                 f"social media influencers {party} {state or 'India'} support",
                 f"news channel coverage {party} recent trends",
                 f"digital media strategy {party} effectiveness {current_year}",
-                f"content viral trends {party} {state or 'India'} analysis"
+                f"content viral trends {party} {state or 'India'} analysis",
+                f"emerging media platforms {party} {state or 'India'} presence {current_year}"
+            ],
+            "social_media_strategy": [
+                f"social media strategy {party} {state or 'India'} effectiveness {current_year}",
+                f"digital campaign success {party} {state or 'India'} case studies",
+                f"social media reach {party} {state or 'India'} engagement metrics",
+                f"platform specific strategy {party} Twitter Facebook Instagram",
+                f"viral political content {party} {state or 'India'} analysis"
+            ],
+            "influencer_intelligence": [
+                f"political influencers {state or 'India'} supporting {party} {current_year}",
+                f"social media influencers {state or 'India'} political opinions {current_year}",
+                f"YouTube political channels {state or 'India'} {party} coverage",
+                f"Instagram political influencers {state or 'India'} follower demographics",
+                f"Twitter political influencers {state or 'India'} engagement rates",
+                f"regional influencers {state or 'India'} political endorsements {current_year}",
+                f"celebrity endorsements {party} {state or 'India'} social media impact"
+            ],
+            "hashtag_trends": [
+                f"trending hashtags {party} {state or 'India'} {current_year}",
+                f"political hashtags {state or 'India'} viral trending {current_year}",
+                f"opposition hashtags against {party} {state or 'India'} trending",
+                f"campaign hashtags {party} {state or 'India'} performance analysis",
+                f"election hashtags {state or 'India'} {current_year} trending topics"
+            ],
+            "target_audience_analysis": [
+                f"social media demographics {party} {state or 'India'} supporters analysis",
+                f"age group social media engagement {party} {state or 'India'} patterns",
+                f"gender based social media preferences {party} {state or 'India'}",
+                f"urban rural social media usage {party} {state or 'India'} patterns",
+                f"language preferences social media {state or 'India'} political content",
+                f"platform preferences by demographics {party} {state or 'India'} analysis"
+            ],
+            "social_campaigns": [
+                f"successful social media campaigns {party} {state or 'India'} {current_year}",
+                f"digital outreach programs {party} {state or 'India'} effectiveness",
+                f"voter mobilization campaigns {party} {state or 'India'} social media",
+                f"awareness campaigns {party} {state or 'India'} digital platforms",
+                f"community engagement initiatives {party} {state or 'India'} social media"
+            ],
+            "platform_analytics": [
+                f"Facebook political advertising {party} {state or 'India'} spend analysis",
+                f"Instagram political content {party} {state or 'India'} engagement metrics",
+                f"Twitter political discussions {party} {state or 'India'} sentiment analysis",
+                f"YouTube political videos {party} {state or 'India'} view statistics",
+                f"WhatsApp political messaging {party} {state or 'India'} reach analysis"
             ]
         }
         
         print(f"📅 Collecting intelligence for {current_month}")
         print(f"🚀 Parallel processing {len(intelligence_categories)} categories")
-        print(f"⚡ Async mode: ~60% faster data collection")
         
         # Parallel processing of all categories
         start_time = time.time()
@@ -584,6 +679,12 @@ Provide ultra-detailed tactical intelligence analysis (600-800 words) with speci
 
     def _collect_category_data_fast(self, category: str, queries: List[str], party: str, state: str) -> str:
         """Fast data collection for a single category with concurrent searches"""
+        
+        # Special handling for social media intelligence categories
+        if category in ["social_media_strategy", "influencer_intelligence", "hashtag_trends", 
+                       "target_audience_analysis", "social_campaigns", "platform_analytics"]:
+            return self._collect_social_media_intelligence(category, queries, party, state)
+        
         category_content = []
         
         # Parallel search execution within category
@@ -609,6 +710,205 @@ Provide ultra-detailed tactical intelligence analysis (600-800 words) with speci
             return self._create_real_time_analysis(combined_content, category, party, state)
         else:
             return f"Limited current {category.replace('_', ' ')} intelligence - monitoring for updates."
+
+    def _collect_social_media_intelligence(self, category: str, queries: List[str], party: str, state: str) -> str:
+        """Specialized collection for social media intelligence categories"""
+        print(f"   🔍 Collecting {category.replace('_', ' ')} intelligence...")
+        
+        current_year = datetime.now().year
+        
+        try:
+            if category == "influencer_intelligence":
+                # Discover influencers and analyze their impact
+                influencers = self._discover_social_media_influencers(party, state, current_year)
+                
+                # Analyze influencer data
+                influencer_analysis = self._analyze_influencer_data(influencers, party, state)
+                
+                # Log analytics (without election parameter that's not available here)
+                self._log_social_media_analytics(party, "unknown", state, category, 
+                                               len(influencers), 0, 0, "Comprehensive")
+                
+                return f"""**INFLUENCER INTELLIGENCE ANALYSIS**
+
+**Key Political Influencers Identified:**
+{chr(10).join(f"• {inf}" for inf in influencers[:8])}
+
+**Influencer Impact Assessment:**
+{influencer_analysis}
+
+**Recommended Influencer Engagement Strategy:**
+- Identify top 3-5 influencers for direct collaboration
+- Develop content partnership programs
+- Monitor influencer sentiment and engagement
+- Create influencer-specific campaign materials
+- Track reach and conversion metrics"""
+
+            elif category == "hashtag_trends":
+                # Discover trending hashtags
+                hashtags = self._discover_trending_hashtags(party, state, current_year)
+                
+                # Analyze hashtag performance
+                hashtag_analysis = self._analyze_hashtag_data(hashtags, party, state)
+                
+                # Log analytics
+                self._log_social_media_analytics(party, "unknown", state, category, 
+                                               0, len(hashtags), 0, "Comprehensive")
+                
+                return f"""**HASHTAG TRENDS ANALYSIS**
+
+**Trending Political Hashtags:**
+{chr(10).join(f"• {tag}" for tag in hashtags[:10])}
+
+**Hashtag Performance Analysis:**
+{hashtag_analysis}
+
+**Recommended Hashtag Strategy:**
+- Adopt top-performing hashtags for campaign content
+- Create party-specific branded hashtags
+- Monitor hashtag sentiment and usage patterns
+- Develop counter-hashtag strategies for opposition tags
+- Schedule hashtag campaigns around key events"""
+
+            elif category == "target_audience_analysis":
+                # Analyze target demographics
+                demographics = self._analyze_target_demographics(party, state, current_year)
+                
+                return f"""**TARGET AUDIENCE ANALYSIS**
+
+**Age Group Insights:**
+{chr(10).join(f"• {age}: Priority demographic" for age in list(demographics.get('age_groups', {}).keys())[:5])}
+
+**Gender Engagement Patterns:**
+{chr(10).join(f"• {gender}: Engagement strategy required" for gender in list(demographics.get('gender_patterns', {}).keys())[:3])}
+
+**Platform Preferences:**
+{chr(10).join(f"• {platform}: High engagement potential" for platform in list(demographics.get('platform_preferences', {}).keys())[:5])}
+
+**Targeting Recommendations:**
+- Customize content for each age group
+- Develop gender-specific messaging strategies
+- Optimize platform-specific content formats
+- Create demographic-targeted ad campaigns
+- Monitor engagement patterns by demographic"""
+
+            elif category == "social_campaigns":
+                # Generate campaign strategies
+                influencers = self._discover_social_media_influencers(party, state, current_year)
+                hashtags = self._discover_trending_hashtags(party, state, current_year)
+                demographics = self._analyze_target_demographics(party, state, current_year)
+                
+                campaigns = self._generate_social_media_campaigns(party, state, influencers, hashtags, demographics)
+                
+                # Log analytics
+                total_campaigns = (len(campaigns.get('influencer_campaigns', [])) + 
+                                 len(campaigns.get('hashtag_campaigns', [])) + 
+                                 len(campaigns.get('demographic_campaigns', [])))
+                self._log_social_media_analytics(party, "unknown", state, category, 
+                                               len(influencers), len(hashtags), total_campaigns, "Comprehensive")
+                
+                return f"""**SOCIAL MEDIA CAMPAIGN STRATEGIES**
+
+**Influencer Collaboration Campaigns:**
+{chr(10).join(f"• {camp['influencer']}: {camp['campaign_type']}" for camp in campaigns['influencer_campaigns'][:5])}
+
+**Hashtag Campaign Themes:**
+{chr(10).join(f"• {camp['hashtag']}: {camp['campaign_theme']}" for camp in campaigns['hashtag_campaigns'][:5])}
+
+**Demographic-Targeted Campaigns:**
+{chr(10).join(f"• {camp['target_demographic']}: {camp['content_style']}" for camp in campaigns['demographic_campaigns'][:5])}
+
+**Implementation Roadmap:**
+- Phase 1: Influencer outreach and partnership agreements
+- Phase 2: Hashtag campaign launch with content calendar
+- Phase 3: Demographic-targeted content rollout
+- Phase 4: Cross-platform campaign amplification
+- Phase 5: Performance monitoring and optimization"""
+
+            else:
+                # Default social media analysis using web search
+                category_content = []
+                
+                for query in queries[:3]:  # Limit queries for specialized analysis
+                    try:
+                        search_result = self._fast_web_search(query)
+                        if search_result and len(search_result.strip()) > 50:
+                            category_content.append(search_result)
+                        time.sleep(0.5)
+                    except:
+                        continue
+                
+                combined_content = "\n\n---SOCIAL MEDIA BREAK---\n\n".join(category_content)
+                if combined_content.strip():
+                    return self._create_social_media_analysis(combined_content, category, party, state)
+                else:
+                    return f"Limited {category.replace('_', ' ')} intelligence - requires enhanced social media monitoring."
+        
+        except Exception as e:
+            return f"Social media intelligence collection error for {category}: {str(e)[:200]}"
+
+    def _analyze_influencer_data(self, influencers: List[str], party: str, state: str) -> str:
+        """Analyze influencer data for strategic insights"""
+        if not influencers:
+            return "No significant political influencers identified for detailed analysis."
+        
+        analysis = f"""Based on discovered influencers, key insights:
+• Total identified influencers: {len(influencers)}
+• Potential reach: High-impact political content creators
+• Engagement opportunity: Direct collaboration potential
+• Monitoring priority: Track sentiment and party alignment
+• Strategic value: Amplification of campaign messages"""
+        
+        return analysis
+
+    def _analyze_hashtag_data(self, hashtags: List[str], party: str, state: str) -> str:
+        """Analyze hashtag data for strategic insights"""
+        if not hashtags:
+            return "No significant trending hashtags identified for analysis."
+        
+        analysis = f"""Based on discovered hashtags, strategic insights:
+• Total trending hashtags: {len(hashtags)}
+• Campaign integration: Immediate adoption potential
+• Viral potential: High engagement trending topics
+• Opposition monitoring: Counter-narrative opportunities
+• Strategic timing: Optimal for campaign amplification"""
+        
+        return analysis
+
+    def _create_social_media_analysis(self, content: str, analysis_type: str, party: str, state: str) -> str:
+        """Create specialized social media analysis"""
+        if not content or len(content.strip()) < 50:
+            return f"Limited {analysis_type.replace('_', ' ')} data for social media analysis."
+        
+        try:
+            # Enhanced prompt for social media analysis
+            social_media_prompt = f"""Analyze the following social media intelligence for {party} in {state or 'India'}:
+
+SOCIAL MEDIA INTELLIGENCE:
+{content}
+
+STRATEGIC SOCIAL MEDIA ANALYSIS FRAMEWORK:
+1. **Platform Performance Assessment** - Current effectiveness across platforms
+2. **Content Strategy Insights** - What content performs best
+3. **Audience Engagement Patterns** - How audiences interact with political content
+4. **Viral Potential Analysis** - Opportunities for viral campaign content
+5. **Competitive Analysis** - Opposition social media strategies
+6. **Influencer Impact Assessment** - Key voices and their reach
+7. **Hashtag Strategy Recommendations** - Trending tags to leverage
+8. **Crisis Management Preparedness** - Social media risk mitigation
+
+Provide detailed social media strategy analysis (400-500 words) with specific actionable recommendations:"""
+            
+            analysis = self.llm.invoke(social_media_prompt)
+            
+            # Add social media specific markers
+            timestamped_analysis = f"[SOCIAL MEDIA INTELLIGENCE - {datetime.now().strftime('%B %Y')}]\n\n{analysis}"
+            
+            max_tokens = TOKEN_LIMITS.get(f"{analysis_type}_analysis", 500)
+            return self._truncate_to_tokens(timestamped_analysis, max_tokens)
+            
+        except Exception as e:
+            return f"Social media analysis generation error for {analysis_type}: {str(e)[:200]}"
 
     def _fast_web_search(self, query: str) -> str:
         """Optimized fast web search with reduced timeout and processing"""
@@ -920,6 +1220,291 @@ Provide ultra-detailed tactical intelligence analysis (600-800 words) with speci
         except Exception as e:
             return f"Real-time intelligence gathering error for '{query}': {str(e)[:150]}"
 
+    def _discover_social_media_influencers(self, party: str, state: str, current_year: int) -> List[str]:
+        """Discover key social media influencers in the political space"""
+        print(f"   🔍 Discovering social media influencers for {party} in {state or 'India'}...")
+        
+        influencer_queries = [
+            f"top political influencers {state or 'India'} {current_year} social media",
+            f"political YouTube channels {state or 'India'} {party} supporters",
+            f"Twitter influencers {state or 'India'} political opinions {current_year}",
+            f"Instagram political content creators {state or 'India'} {current_year}",
+            f"political bloggers {state or 'India'} {party} analysis {current_year}"
+        ]
+        
+        discovered_influencers = []
+        influencer_data = {}
+        
+        for query in influencer_queries:
+            try:
+                search_results = DDGS().text(query, num_results=3)
+                
+                for result in search_results:
+                    title = result.get("title", "").lower()
+                    snippet = result.get("body", "").lower()
+                    combined_text = f"{title} {snippet}"
+                    
+                    # Extract influencer names and handles
+                    extracted_influencers = self._extract_influencer_info(combined_text, state)
+                    for influencer in extracted_influencers:
+                        if influencer not in influencer_data:
+                            influencer_data[influencer] = {
+                                "mentions": 1,
+                                "context": snippet[:200]
+                            }
+                        else:
+                            influencer_data[influencer]["mentions"] += 1
+                
+                time.sleep(0.5)
+                
+            except Exception as e:
+                print(f"     ⚠️ Influencer discovery failed for: {query[:50]}")
+                continue
+        
+        # Sort by mentions and return top influencers
+        sorted_influencers = sorted(influencer_data.items(), key=lambda x: x[1]["mentions"], reverse=True)
+        discovered_influencers = [inf[0] for inf in sorted_influencers[:10]]
+        
+        print(f"   📋 Discovered {len(discovered_influencers)} key influencers")
+        return discovered_influencers
+
+    def _extract_influencer_info(self, text: str, state: str) -> List[str]:
+        """Extract influencer names and handles from text"""
+        influencer_patterns = [
+            r'@(\w+)',  # Twitter handles
+            r'(\w+\s+\w+)\s+(?:influencer|youtuber|blogger|creator)',
+            r'(?:influencer|creator|youtuber)\s+(\w+\s+\w+)',
+            r'(\w+\s+\w+)\s+(?:has|have)\s+(?:\d+)?(?:k|K|million|M)?\s+(?:followers|subscribers)',
+            r'popular\s+(?:political\s+)?(?:influencer|creator|youtuber)\s+(\w+\s+\w+)'
+        ]
+        
+        extracted_influencers = []
+        
+        for pattern in influencer_patterns:
+            matches = re.findall(pattern, text, re.IGNORECASE)
+            for match in matches:
+                if isinstance(match, tuple):
+                    match = ' '.join(match)
+                
+                clean_influencer = match.strip().title()
+                if (len(clean_influencer) > 3 and 
+                    len(clean_influencer) < 30 and
+                    not any(generic in clean_influencer.lower() for generic in ['the', 'and', 'for', 'with', 'this', 'that', 'news', 'channel'])):
+                    extracted_influencers.append(clean_influencer)
+        
+        return list(set(extracted_influencers))[:5]
+
+    def _discover_trending_hashtags(self, party: str, state: str, current_year: int) -> List[str]:
+        """Discover trending political hashtags"""
+        print(f"   🔍 Discovering trending hashtags for {party} in {state or 'India'}...")
+        
+        hashtag_queries = [
+            f"trending political hashtags {state or 'India'} {current_year}",
+            f"{party} hashtags trending {state or 'India'} social media",
+            f"viral political hashtags {state or 'India'} {current_year}",
+            f"election hashtags {state or 'India'} {current_year} trending",
+            f"campaign hashtags {party} {state or 'India'} popular"
+        ]
+        
+        discovered_hashtags = []
+        hashtag_data = {}
+        
+        for query in hashtag_queries:
+            try:
+                search_results = DDGS().text(query, num_results=3)
+                
+                for result in search_results:
+                    title = result.get("title", "")
+                    snippet = result.get("body", "")
+                    combined_text = f"{title} {snippet}"
+                    
+                    # Extract hashtags
+                    extracted_hashtags = self._extract_hashtags(combined_text)
+                    for hashtag in extracted_hashtags:
+                        if hashtag not in hashtag_data:
+                            hashtag_data[hashtag] = {
+                                "mentions": 1,
+                                "context": snippet[:100]
+                            }
+                        else:
+                            hashtag_data[hashtag]["mentions"] += 1
+                
+                time.sleep(0.5)
+                
+            except Exception as e:
+                print(f"     ⚠️ Hashtag discovery failed for: {query[:50]}")
+                continue
+        
+        # Sort by mentions and return top hashtags
+        sorted_hashtags = sorted(hashtag_data.items(), key=lambda x: x[1]["mentions"], reverse=True)
+        discovered_hashtags = [tag[0] for tag in sorted_hashtags[:15]]
+        
+        print(f"   📋 Discovered {len(discovered_hashtags)} trending hashtags")
+        return discovered_hashtags
+
+    def _extract_hashtags(self, text: str) -> List[str]:
+        """Extract hashtags from text"""
+        # Pattern to match hashtags
+        hashtag_pattern = r'#(\w+)'
+        hashtags = re.findall(hashtag_pattern, text)
+        
+        # Clean and filter hashtags
+        clean_hashtags = []
+        for hashtag in hashtags:
+            if (len(hashtag) > 2 and 
+                len(hashtag) < 20 and
+                not hashtag.isdigit()):
+                clean_hashtags.append(f"#{hashtag}")
+        
+        return list(set(clean_hashtags))
+
+    def _analyze_target_demographics(self, party: str, state: str, current_year: int) -> Dict:
+        """Analyze target demographics for social media campaigns"""
+        print(f"   🔍 Analyzing target demographics for {party} in {state or 'India'}...")
+        
+        demographic_queries = [
+            f"social media demographics {party} {state or 'India'} supporters {current_year}",
+            f"age group voting patterns {party} {state or 'India'} social media usage",
+            f"gender based political engagement {party} {state or 'India'} digital platforms",
+            f"urban rural digital divide {party} {state or 'India'} social media",
+            f"youth political engagement {party} {state or 'India'} online platforms"
+        ]
+        
+        demographic_insights = {
+            "age_groups": {},
+            "gender_patterns": {},
+            "geographic_distribution": {},
+            "platform_preferences": {},
+            "engagement_patterns": {}
+        }
+        
+        for query in demographic_queries:
+            try:
+                search_results = DDGS().text(query, num_results=2)
+                
+                for result in search_results:
+                    snippet = result.get("body", "")
+                    
+                    # Extract demographic insights
+                    age_insights = self._extract_age_insights(snippet)
+                    gender_insights = self._extract_gender_insights(snippet)
+                    platform_insights = self._extract_platform_insights(snippet)
+                    
+                    # Aggregate insights
+                    for insight in age_insights:
+                        demographic_insights["age_groups"][insight] = demographic_insights["age_groups"].get(insight, 0) + 1
+                    
+                    for insight in gender_insights:
+                        demographic_insights["gender_patterns"][insight] = demographic_insights["gender_patterns"].get(insight, 0) + 1
+                    
+                    for insight in platform_insights:
+                        demographic_insights["platform_preferences"][insight] = demographic_insights["platform_preferences"].get(insight, 0) + 1
+                
+                time.sleep(0.5)
+                
+            except Exception as e:
+                print(f"     ⚠️ Demographic analysis failed for: {query[:50]}")
+                continue
+        
+        print(f"   📊 Analyzed target demographics across multiple dimensions")
+        return demographic_insights
+
+    def _extract_age_insights(self, text: str) -> List[str]:
+        """Extract age-related insights from text"""
+        age_patterns = [
+            r'(\d{2}-\d{2})\s+(?:year|age)',
+            r'(youth|young|millennial|gen z|gen x|senior|elderly)',
+            r'(18-25|26-35|36-45|46-55|56-65|65\+)',
+            r'(first time voters|college students|working professionals|retired)'
+        ]
+        
+        age_insights = []
+        for pattern in age_patterns:
+            matches = re.findall(pattern, text.lower())
+            for match in matches:
+                if isinstance(match, tuple):
+                    match = ' '.join(match)
+                age_insights.append(match.strip())
+        
+        return list(set(age_insights))
+
+    def _extract_gender_insights(self, text: str) -> List[str]:
+        """Extract gender-related insights from text"""
+        gender_patterns = [
+            r'(women|female|male|men)\s+(?:voters|supporters|engagement)',
+            r'(?:gender|sex)\s+(?:gap|difference|pattern)',
+            r'(working women|housewives|professional women|stay-at-home mothers)'
+        ]
+        
+        gender_insights = []
+        for pattern in gender_patterns:
+            matches = re.findall(pattern, text.lower())
+            for match in matches:
+                if isinstance(match, tuple):
+                    match = ' '.join(match)
+                gender_insights.append(match.strip())
+        
+        return list(set(gender_insights))
+
+    def _extract_platform_insights(self, text: str) -> List[str]:
+        """Extract platform preference insights from text"""
+        platform_patterns = [
+            r'(facebook|instagram|twitter|youtube|whatsapp|linkedin|tiktok|snapchat)',
+            r'(social media|digital platform|online engagement)',
+            r'(mobile usage|smartphone|desktop|tablet)'
+        ]
+        
+        platform_insights = []
+        for pattern in platform_patterns:
+            matches = re.findall(pattern, text.lower())
+            for match in matches:
+                if isinstance(match, tuple):
+                    match = ' '.join(match)
+                platform_insights.append(match.strip())
+        
+        return list(set(platform_insights))
+
+    def _generate_social_media_campaigns(self, party: str, state: str, influencers: List[str], 
+                                       hashtags: List[str], demographics: Dict) -> Dict:
+        """Generate targeted social media campaign strategies"""
+        
+        campaign_strategies = {
+            "influencer_campaigns": [],
+            "hashtag_campaigns": [],
+            "demographic_campaigns": [],
+            "platform_specific_campaigns": [],
+            "content_themes": []
+        }
+        
+        # Generate influencer collaboration campaigns
+        for influencer in influencers[:5]:
+            campaign_strategies["influencer_campaigns"].append({
+                "influencer": influencer,
+                "campaign_type": "Political Awareness Collaboration",
+                "content_format": "Interview/Discussion/Policy Explanation",
+                "target_metrics": "Reach, Engagement, Conversion to Support"
+            })
+        
+        # Generate hashtag campaigns
+        for hashtag in hashtags[:8]:
+            campaign_strategies["hashtag_campaigns"].append({
+                "hashtag": hashtag,
+                "campaign_theme": f"Build momentum around {hashtag}",
+                "content_strategy": "User-generated content, policy explanations, success stories",
+                "engagement_tactics": "Contests, challenges, user testimonials"
+            })
+        
+        # Generate demographic-specific campaigns
+        for age_group in demographics.get("age_groups", {}).keys():
+            campaign_strategies["demographic_campaigns"].append({
+                "target_demographic": age_group,
+                "content_style": "Age-appropriate messaging and visuals",
+                "platform_focus": "Platform preference based on demographic data",
+                "key_issues": "Issues relevant to this demographic"
+            })
+        
+        return campaign_strategies
+
     def _create_real_time_analysis(self, content: str, analysis_type: str, party: str, state: str = None) -> str:
         """Create analysis focused on current political developments"""
         if not content or len(content.strip()) < 50:
@@ -1025,6 +1610,12 @@ Provide current political analysis (400-500 words) with focus on ACTIONABLE inte
                         "demographic_intelligence": all_data.get("demographic_intelligence", "")[:400],
                         "education_sentiment": all_data.get("education_sentiment", "")[:400],
                         "media_landscape": all_data.get("media_landscape", "")[:400],
+                        "social_media_strategy": all_data.get("social_media_strategy", "")[:400],
+                        "influencer_intelligence": all_data.get("influencer_intelligence", "")[:400],
+                        "hashtag_trends": all_data.get("hashtag_trends", "")[:400],
+                        "target_audience_analysis": all_data.get("target_audience_analysis", "")[:400],
+                        "social_campaigns": all_data.get("social_campaigns", "")[:400],
+                        "platform_analytics": all_data.get("platform_analytics", "")[:400],
                         "sample_text": sample[:400],
                         "header": header,
                         "party": party,
@@ -1162,6 +1753,12 @@ Provide current political analysis (400-500 words) with focus on ACTIONABLE inte
                 "demographic_intelligence": all_data.get("demographic_intelligence", "")[:400],
                 "education_sentiment": all_data.get("education_sentiment", "")[:400],
                 "media_landscape": all_data.get("media_landscape", "")[:400],
+                "social_media_strategy": all_data.get("social_media_strategy", "")[:400],
+                "influencer_intelligence": all_data.get("influencer_intelligence", "")[:400],
+                "hashtag_trends": all_data.get("hashtag_trends", "")[:400],
+                "target_audience_analysis": all_data.get("target_audience_analysis", "")[:400],
+                "social_campaigns": all_data.get("social_campaigns", "")[:400],
+                "platform_analytics": all_data.get("platform_analytics", "")[:400],
                 "sample_text": sample[:400],
                 "header": header,
                 "party": party,
@@ -1256,6 +1853,28 @@ TACTICAL EXECUTIVE SUMMARY:"""
         except:
             pass  # Fail silently for logging
 
+    def _log_social_media_analytics(self, party: str, election: str, state: str, 
+                                  category: str, influencers_found: int, 
+                                  hashtags_found: int, campaigns_generated: int, 
+                                  analysis_quality: str):
+        """Log social media analytics statistics"""
+        try:
+            conn = sqlite3.connect(self.db_path)
+            cursor = conn.cursor()
+            
+            cursor.execute('''
+                INSERT INTO social_media_analytics 
+                (party, election, state, category, influencers_found, hashtags_found, 
+                 campaigns_generated, analysis_quality)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+            ''', (party, election, state, category, influencers_found, hashtags_found, 
+                  campaigns_generated, analysis_quality))
+            
+            conn.commit()
+            conn.close()
+        except:
+            pass  # Fail silently for logging
+
     def export_comprehensive_roadmap(self, roadmap: Dict, party: str, 
                                    election: str, output_file: str):
         """Export comprehensive roadmap with all analytics"""
@@ -1293,7 +1912,13 @@ TACTICAL EXECUTIVE SUMMARY:"""
                 "opposition_activities": "Opposition Activities & Counter-strategies",
                 "demographic_intelligence": "Women & Youth Demographic Intelligence",
                 "education_sentiment": "Education Policy & Student Sentiment",
-                "media_landscape": "Media Coverage & Influence Analysis"
+                "media_landscape": "Media Coverage & Influence Analysis",
+                "social_media_strategy": "Social Media Strategy & Digital Engagement",
+                "influencer_intelligence": "Political Influencer Analysis & Outreach",
+                "hashtag_trends": "Trending Hashtags & Viral Content Analysis",
+                "target_audience_analysis": "Social Media Audience Demographics & Targeting",
+                "social_campaigns": "Social Media Campaign Strategies & Implementation",
+                "platform_analytics": "Platform-Specific Performance & Analytics"
             }
             
             for analysis_type, content in data.items():
