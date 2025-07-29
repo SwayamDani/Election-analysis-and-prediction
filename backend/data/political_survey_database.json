@@ -1,0 +1,5541 @@
+{
+  "metadata": {
+    "survey_name": "Social and Political Barometer Post-poll Study 2024",
+    "organization": "Lokniti, CSDS",
+    "extraction_date": "2025-07-25T14:49:47.514821",
+    "total_questions": 58,
+    "data_source": "auto_extracted"
+  },
+  "questions": {
+    "Q1": {
+      "question_text": "While talking to people about the recent Lok Sabha election, we found that some people were not able to vote. How about you – were you able to vote or not? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "1": {
+          "text": "Not able to vote",
+          "count": 1270,
+          "percentage": 6.5,
+          "valid_percentage": null
+        },
+        "2": {
+          "text": "Able to vote",
+          "count": 18393,
+          "percentage": 93.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q2": {
+      "question_text": "(If option 2 in Q1) When did you decide whom to vote for – on the day of voting, a day or two before voting, during the campaign, after announcement of candidates or even before that? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "On the day of voting",
+          "count": 2591,
+          "percentage": 13.2,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "A day or two before voting",
+          "count": 2465,
+          "percentage": 12.5,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "During the campaign",
+          "count": 3801,
+          "percentage": 19.3,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "After the announcement of candidates",
+          "count": 3809,
+          "percentage": 19.4,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Even before announcement of candidates",
+          "count": 5059,
+          "percentage": 25.7,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 669,
+          "percentage": 3.4,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable",
+          "count": 1270,
+          "percentage": 6.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q3": {
+      "question_text": "(If option 2 in Q1) People have different considerations while deciding whom to vote for. In this election what mattered to you more – party or candidate? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Party",
+          "count": 9170,
+          "percentage": 46.6,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Candidate",
+          "count": 6664,
+          "percentage": 33.9,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "PM candidate",
+          "count": 1763,
+          "percentage": 9.0,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 641,
+          "percentage": 3.3,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable",
+          "count": 1270,
+          "percentage": 6.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q4": {
+      "question_text": "(If option 2 in Q1) Which party did you vote for? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "001": {
+          "text": "Indian National Congress",
+          "count": 3897,
+          "percentage": 19.8,
+          "valid_percentage": null
+        },
+        "002": {
+          "text": "Bharatiya Janta Party",
+          "count": 6724,
+          "percentage": 34.2,
+          "valid_percentage": null
+        },
+        "003": {
+          "text": "Bahujan Samaj Party",
+          "count": 375,
+          "percentage": 1.9,
+          "valid_percentage": null
+        },
+        "004": {
+          "text": "Aam Adami Party",
+          "count": 213,
+          "percentage": 1.1,
+          "valid_percentage": null
+        },
+        "005": {
+          "text": "Communist Party of India-Marxist",
+          "count": 382,
+          "percentage": 1.9,
+          "valid_percentage": null
+        },
+        "007": {
+          "text": "Yuvajana Sramika Rythu Congress Party",
+          "count": 455,
+          "percentage": 2.3,
+          "valid_percentage": null
+        },
+        "008": {
+          "text": "Telegu Desam Party",
+          "count": 444,
+          "percentage": 2.3,
+          "valid_percentage": null
+        },
+        "019": {
+          "text": "Rashtriya Janata Dal (RJD)",
+          "count": 326,
+          "percentage": 1.7,
+          "valid_percentage": null
+        },
+        "072": {
+          "text": "Biju Janata Dal",
+          "count": 309,
+          "percentage": 1.6,
+          "valid_percentage": null
+        },
+        "086": {
+          "text": "All India Anna Dravida Munnetra Kazhagam",
+          "count": 233,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "087": {
+          "text": "Dravida Munnetra Kazhagam",
+          "count": 241,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "095": {
+          "text": "Pattali Makkal Katchi",
+          "count": 199,
+          "percentage": 1.0,
+          "valid_percentage": null
+        },
+        "102": {
+          "text": "Naam Tamilar Katchi",
+          "count": 192,
+          "percentage": 1.0,
+          "valid_percentage": null
+        },
+        "111": {
+          "text": "Samajwadi Party",
+          "count": 968,
+          "percentage": 4.9,
+          "valid_percentage": null
+        },
+        "112": {
+          "text": "All India Trinamool Congress",
+          "count": 1000,
+          "percentage": 5.1,
+          "valid_percentage": null
+        },
+        "995": {
+          "text": "NOTA",
+          "count": 211,
+          "percentage": 1.1,
+          "valid_percentage": null
+        },
+        "999": {
+          "text": "Not applicable",
+          "count": 1270,
+          "percentage": 6.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q4a": {
+      "question_text": "Would you say that the party you voted for was the one you really wanted to vote, or you voted for the party because there was no good alternative available? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "I really wanted to vote for this party only",
+          "count": 15239,
+          "percentage": 77.5,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 905,
+          "percentage": 4.6,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable",
+          "count": 1270,
+          "percentage": 6.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q5": {
+      "question_text": "(If option 2 in Q1) In deciding whom to vote for, whose opinion mattered to you the most? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "00": {
+          "text": "No one, I voted on my own",
+          "count": 10297,
+          "percentage": 52.4,
+          "valid_percentage": null
+        },
+        "01": {
+          "text": "Husband/wife",
+          "count": 1475,
+          "percentage": 7.5,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Parents",
+          "count": 698,
+          "percentage": 3.5,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Other family members",
+          "count": 2401,
+          "percentage": 12.2,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Caste/ Community leaders",
+          "count": 975,
+          "percentage": 5.0,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Religious leaders/Guru, Baba, Maulvi, Padre",
+          "count": 237,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "06": {
+          "text": "Friends/neighbours",
+          "count": 597,
+          "percentage": 3.0,
+          "valid_percentage": null
+        },
+        "07": {
+          "text": "Co-workers/colleagues",
+          "count": 291,
+          "percentage": 1.5,
+          "valid_percentage": null
+        },
+        "08": {
+          "text": "Local political leader",
+          "count": 593,
+          "percentage": 3.0,
+          "valid_percentage": null
+        },
+        "97": {
+          "text": "Others",
+          "count": 449,
+          "percentage": 2.3,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know",
+          "count": 379,
+          "percentage": 1.9,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable",
+          "count": 1270,
+          "percentage": 6.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q6": {
+      "question_text": "(If option 1 in Q1) Why were you not able to vote in the recently held Lok Sabha election? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "I was not in my village/city.",
+          "count": 474,
+          "percentage": 2.4,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "I was ill.",
+          "count": 407,
+          "percentage": 2.1,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable",
+          "count": 18393,
+          "percentage": 93.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q7": {
+      "question_text": "People often differ in their views on the characteristics that are essential to democracy. If you have to choose only one of the things that I am going to read, which one would you chose as the most essential characteristics to a democracy?",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Opportunity to change the government through free and fair elections",
+          "count": 8349,
+          "percentage": 42.5,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Freedom to criticize those in power",
+          "count": 2911,
+          "percentage": 14.8,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Equal rights to everyone",
+          "count": 6836,
+          "percentage": 34.8,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 1567,
+          "percentage": 8.0,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q8a": {
+      "question_text": "Now let us talk about the election campaign during this election. How interested were you in the election campaign this time – a great deal, somewhat or not at all? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Great deal",
+          "count": 5638,
+          "percentage": 28.7,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat",
+          "count": 8343,
+          "percentage": 42.4,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Not at all",
+          "count": 4439,
+          "percentage": 22.6,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 1242,
+          "percentage": 6.3,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q10": {
+      "question_text": "Are you satisfied or dissatisfied with the performance of the BJP led NDA government at the Centre over the last five years? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Fully satisfied",
+          "count": 4527,
+          "percentage": 23.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat satisfied",
+          "count": 7080,
+          "percentage": 36.0,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Somewhat dissatisfied",
+          "count": 3669,
+          "percentage": 18.7,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Fully dissatisfied",
+          "count": 3434,
+          "percentage": 17.5,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 953,
+          "percentage": 4.8,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q11a": {
+      "question_text": "Which is the one work done by the central government in the last five years that you have liked the most? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Creation of employment opportunities",
+          "count": 1095,
+          "percentage": 5.6,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Reduction of poverty",
+          "count": 1261,
+          "percentage": 6.4,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Construction of Ram Mandir",
+          "count": 4410,
+          "percentage": 22.4,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Strengthening Indian culture",
+          "count": 362,
+          "percentage": 1.8,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Promoting Hindutva/ Sanatan Dharma",
+          "count": 820,
+          "percentage": 4.2,
+          "valid_percentage": null
+        },
+        "06": {
+          "text": "Helping Economically Weaker Sections",
+          "count": 631,
+          "percentage": 3.2,
+          "valid_percentage": null
+        },
+        "07": {
+          "text": "Promoting India’s international/global image",
+          "count": 656,
+          "percentage": 3.3,
+          "valid_percentage": null
+        },
+        "09": {
+          "text": "Dealing with corruption",
+          "count": 440,
+          "percentage": 2.2,
+          "valid_percentage": null
+        },
+        "11": {
+          "text": "Taking initiative for development",
+          "count": 984,
+          "percentage": 5.0,
+          "valid_percentage": null
+        },
+        "12": {
+          "text": "Creating better infrastructure",
+          "count": 354,
+          "percentage": 1.8,
+          "valid_percentage": null
+        },
+        "15": {
+          "text": "Improving in supply of drinking water",
+          "count": 238,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "16": {
+          "text": "Improvement in electricity supply",
+          "count": 187,
+          "percentage": 1.0,
+          "valid_percentage": null
+        },
+        "17": {
+          "text": "Improvement in health sector",
+          "count": 239,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "20": {
+          "text": "Improved law and order situation",
+          "count": 196,
+          "percentage": 1.0,
+          "valid_percentage": null
+        },
+        "22": {
+          "text": "Better service delivery",
+          "count": 421,
+          "percentage": 2.1,
+          "valid_percentage": null
+        },
+        "23": {
+          "text": "Modi’s leadership",
+          "count": 411,
+          "percentage": 2.1,
+          "valid_percentage": null
+        },
+        "24": {
+          "text": "Abrogation of Article",
+          "count": 370,
+          "percentage": 290.0,
+          "valid_percentage": null
+        },
+        "96": {
+          "text": "Did not like any work",
+          "count": 2790,
+          "percentage": 14.2,
+          "valid_percentage": null
+        },
+        "97": {
+          "text": "Any other",
+          "count": 512,
+          "percentage": 2.6,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t know/Can’t Say",
+          "count": 2373,
+          "percentage": 12.1,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q11b": {
+      "question_text": "Which is the one work done by the central government in the last five years that you have disliked the most? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Growing unemployment",
+          "count": 4547,
+          "percentage": 23.1,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Increasing poverty",
+          "count": 2209,
+          "percentage": 11.2,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Communalism/ religious conflicts",
+          "count": 1464,
+          "percentage": 7.4,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Growing conflict among communities",
+          "count": 343,
+          "percentage": 1.7,
+          "valid_percentage": null
+        },
+        "06": {
+          "text": "Price rise/ inflation",
+          "count": 4688,
+          "percentage": 23.8,
+          "valid_percentage": null
+        },
+        "07": {
+          "text": "Enacting Citizenship Amendment Act",
+          "count": 191,
+          "percentage": 1.0,
+          "valid_percentage": null
+        },
+        "08": {
+          "text": "Increasing corruption",
+          "count": 631,
+          "percentage": 3.2,
+          "valid_percentage": null
+        },
+        "10": {
+          "text": "Unsatisfactory initiatives/pace of development",
+          "count": 206,
+          "percentage": 1.0,
+          "valid_percentage": null
+        },
+        "17": {
+          "text": "Lack of improvements in agricultural sector",
+          "count": 271,
+          "percentage": 1.4,
+          "valid_percentage": null
+        },
+        "22": {
+          "text": "Abrogation of Article",
+          "count": 370,
+          "percentage": 75.0,
+          "valid_percentage": null
+        },
+        "96": {
+          "text": "Liked every work",
+          "count": 1207,
+          "percentage": 6.1,
+          "valid_percentage": null
+        },
+        "97": {
+          "text": "Any other",
+          "count": 449,
+          "percentage": 2.3,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t know/Can’t Say",
+          "count": 2077,
+          "percentage": 10.6,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q12": {
+      "question_text": "I would now read out a statement. Please tell me whether you agree or disagree with it. In a democracy, the will of the majority community should prevail? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Fully agree",
+          "count": 3692,
+          "percentage": 18.8,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat agree",
+          "count": 6183,
+          "percentage": 31.4,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Somewhat disagree",
+          "count": 3782,
+          "percentage": 19.2,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Fully disagree",
+          "count": 3927,
+          "percentage": 20.0,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 2079,
+          "percentage": 10.6,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q13": {
+      "question_text": "Please tell me how much trust you have in the following. Is it a great deal of trust, some trust, not much trust or no trust at all? a: Supreme Court B: Political Parties c: Indian Media d: Election Commission of",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Great deal",
+          "count": 12003,
+          "percentage": 61.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Some trust",
+          "count": 4306,
+          "percentage": 21.9,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Not much",
+          "count": 1196,
+          "percentage": 6.1,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Not at all",
+          "count": 656,
+          "percentage": 3.3,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q14a": {
+      "question_text": "Is there any political party you feel close to? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "02": {
+          "text": "Yes",
+          "count": 8753,
+          "percentage": 44.5,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Did not respond",
+          "count": 2452,
+          "percentage": 12.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q14b": {
+      "question_text": "(If 2 in Q14a) Which party? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Congress/INC",
+          "count": 2045,
+          "percentage": 10.4,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "BJP/ Bharatiya Janata Party",
+          "count": 3784,
+          "percentage": 19.2,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "BSP/ Bahujan Samaj Party",
+          "count": 273,
+          "percentage": 1.4,
+          "valid_percentage": null
+        },
+        "13": {
+          "text": "All India Trinamool Congress/AITC",
+          "count": 486,
+          "percentage": 2.5,
+          "valid_percentage": null
+        },
+        "36": {
+          "text": "Samajwadi Party / SP",
+          "count": 290,
+          "percentage": 1.5,
+          "valid_percentage": null
+        },
+        "997": {
+          "text": "Other regional parties",
+          "count": 256,
+          "percentage": 1.3,
+          "valid_percentage": null
+        },
+        "998": {
+          "text": "No response/Undecided",
+          "count": 240,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "999": {
+          "text": "Not applicable",
+          "count": 10910,
+          "percentage": 55.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q15": {
+      "question_text": "I would now read out a statement. Please tell me whether you agree or disagree with it. Even if it is not liked by the majority, the government must protect the interests of the minorities? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Fully agree",
+          "count": 6687,
+          "percentage": 34.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat agree",
+          "count": 7015,
+          "percentage": 35.7,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Somewhat disagree",
+          "count": 2838,
+          "percentage": 14.4,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Fully disagree",
+          "count": 1100,
+          "percentage": 5.6,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 2024,
+          "percentage": 10.3,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q16": {
+      "question_text": "In whatever financial condition you are placed today, on the whole are you satisfied or dissatisfied with it? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Fully satisfied",
+          "count": 4357,
+          "percentage": 22.2,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat satisfied",
+          "count": 8657,
+          "percentage": 44.0,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Somewhat dissatisfied",
+          "count": 3562,
+          "percentage": 18.1,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Fully dissatisfied",
+          "count": 2059,
+          "percentage": 10.5,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 1027,
+          "percentage": 5.2,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q17": {
+      "question_text": "What mattered to you more while deciding which party to vote for – the work done by central government or the work done by your state government? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Central government",
+          "count": 4324,
+          "percentage": 22.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "State government",
+          "count": 4365,
+          "percentage": 22.2,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Both governments equally",
+          "count": 7889,
+          "percentage": 40.1,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Neither government",
+          "count": 1730,
+          "percentage": 8.8,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Did not respond",
+          "count": 1355,
+          "percentage": 6.9,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q18": {
+      "question_text": "Now, I will read out a statement. Please tell me whether you agree with it or disagree with it: We should have a strong leader who does not have to bother about elections? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Fully agree",
+          "count": 6700,
+          "percentage": 34.1,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat agree",
+          "count": 6508,
+          "percentage": 33.1,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Somewhat disagree",
+          "count": 2780,
+          "percentage": 14.1,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Fully disagree",
+          "count": 1540,
+          "percentage": 7.8,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 2134,
+          "percentage": 10.9,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q20": {
+      "question_text": "(If benefitted from any scheme) Based on your overall experience, how easy or difficult was it to benefit from welfare schemes – was it very easy, easy, difficult or very difficult? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Very easy",
+          "count": 1901,
+          "percentage": 9.7,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Easy",
+          "count": 5558,
+          "percentage": 28.3,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Difficult",
+          "count": 5710,
+          "percentage": 29.0,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Very difficult",
+          "count": 2236,
+          "percentage": 11.4,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 575,
+          "percentage": 2.9,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable",
+          "count": 3683,
+          "percentage": 18.7,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q21": {
+      "question_text": "Building better roads and railways is more important for the nation’s development than subsidizing/supporting the poor via welfare schemes. Do you agree or disagree? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Fully agree",
+          "count": 4192,
+          "percentage": 21.3,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat agree",
+          "count": 6623,
+          "percentage": 33.7,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Somewhat disagree",
+          "count": 4175,
+          "percentage": 21.2,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Fully disagree",
+          "count": 2801,
+          "percentage": 14.2,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 1872,
+          "percentage": 9.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q22": {
+      "question_text": "Do you think the government should deposit money in people’s bank accounts rather than give subsidized wheat/rice, gas cylinders etc. at a lower price? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Should deposit money",
+          "count": 4012,
+          "percentage": 20.4,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Give wheat / rice etc",
+          "count": 6138,
+          "percentage": 31.2,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Should do both",
+          "count": 7108,
+          "percentage": 36.1,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Should do neither",
+          "count": 1124,
+          "percentage": 5.7,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Can’t say/ Don’t Know",
+          "count": 1281,
+          "percentage": 6.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q23": {
+      "question_text": "Some people say that in a democracy people should have the right to oppose a decision taken by the leader. Others say, even if it is a democracy, people should not oppose the decision taken by the leader. What is your opinion on this?",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Can oppose the decision",
+          "count": 12943,
+          "percentage": 65.8,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Not right to oppose the decision",
+          "count": 3807,
+          "percentage": 19.4,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 2913,
+          "percentage": 14.8,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q24": {
+      "question_text": "To what extent your decision about which party or candidate to vote for depend on who you want to see as India’s Prime Minister – to a great extent, somewhat, not much or not at all? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "A great extent",
+          "count": 5186,
+          "percentage": 26.4,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat",
+          "count": 6614,
+          "percentage": 33.6,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Not much",
+          "count": 3812,
+          "percentage": 19.4,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Not at all",
+          "count": 2014,
+          "percentage": 10.2,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t know/ Can’t Say",
+          "count": 2036,
+          "percentage": 10.4,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q25a": {
+      "question_text": "How much trust do you have in Electronic Voting Machines (EVM) – a lot of trust, some trust, no trust at all? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "A lot of trust",
+          "count": 6101,
+          "percentage": 31.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Some trust",
+          "count": 8505,
+          "percentage": 43.3,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "No trust at all",
+          "count": 3275,
+          "percentage": 16.7,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/ Can’t Say",
+          "count": 1782,
+          "percentage": 9.1,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q25b": {
+      "question_text": "Compared to five years ago, do you think your trust in Electronic Voting Machine (EVM) has increased or decreased? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Increased",
+          "count": 6433,
+          "percentage": 32.7,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Decreased",
+          "count": 5911,
+          "percentage": 30.1,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Remained Same",
+          "count": 5529,
+          "percentage": 28.1,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 1789,
+          "percentage": 9.1,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q26": {
+      "question_text": "Once leaders are elected, there is no need to have courts and constitutional institutions to check the powers of an elected government. What do you think—there is no need to check powers or it is necessary to have checks?",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "No need to have checks on elected government",
+          "count": 5369,
+          "percentage": 27.3,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Necessary to have checks",
+          "count": 11310,
+          "percentage": 57.5,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 2984,
+          "percentage": 15.2,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q27": {
+      "question_text": "As compared to five years ago, how is the economic condition of your household today – would you say it has become much better, better, remained same, become worse or much worse? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Much better",
+          "count": 2676,
+          "percentage": 13.6,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Better",
+          "count": 5766,
+          "percentage": 29.3,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Remained same",
+          "count": 6910,
+          "percentage": 35.1,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Worse",
+          "count": 2516,
+          "percentage": 12.8,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Much worse",
+          "count": 947,
+          "percentage": 4.8,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 848,
+          "percentage": 4.3,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q28": {
+      "question_text": "Recently a number of Opposition leaders have been arrested on charges of corruption but hardly any leader of the BJP has been arrested on similar grounds.  Keeping this in mind would you say that leaders of the BJP are less corrupt than the leaders of Opposition parties or are",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Opposition leaders arrested due to political reasons",
+          "count": 8612,
+          "percentage": 43.8,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "BJP leaders are less corrupt",
+          "count": 4512,
+          "percentage": 22.9,
+          "valid_percentage": null
+        },
+        "97": {
+          "text": "Any other",
+          "count": 324,
+          "percentage": 1.6,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/ Can’t Say",
+          "count": 6215,
+          "percentage": 31.6,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q29": {
+      "question_text": "Some people think that in a democracy, citizens should have the right to ask the leader to do certain things. Others think that it is up to the leader to decide what to do and citizens do not have the right to interfere. What do you think?",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Citizens should have the right",
+          "count": 13146,
+          "percentage": 66.9,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Citizens do not have the right",
+          "count": 3923,
+          "percentage": 19.9,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/ Can’t Say",
+          "count": 2594,
+          "percentage": 13.2,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q30": {
+      "question_text": "Minorities should adopt the customs of the majority. Do you agree or disagree with this statement? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Fully agree",
+          "count": 3916,
+          "percentage": 19.9,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat agree",
+          "count": 5951,
+          "percentage": 30.3,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Somewhat disagree",
+          "count": 3554,
+          "percentage": 18.1,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Fully disagree",
+          "count": 3548,
+          "percentage": 18.0,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 2695,
+          "percentage": 13.7,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q31": {
+      "question_text": "If Narendra Modi was not the BJP’s Prime Ministerial candidate, would you have still voted for the same party as you have done or your decision would have changed? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Would have voted for the same party",
+          "count": 9468,
+          "percentage": 48.2,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Would have voted for a different party",
+          "count": 4496,
+          "percentage": 22.9,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Not sure about voting choice",
+          "count": 666,
+          "percentage": 3.4,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 3763,
+          "percentage": 19.1,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable/Did not vote",
+          "count": 1270,
+          "percentage": 6.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q32": {
+      "question_text": "I will read out two statements. Please tell me which statement you agree with the most – first or second? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "98": {
+          "text": "No response",
+          "count": 1921,
+          "percentage": 9.8,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q33": {
+      "question_text": "Who do you want to see as the Prime Minister after this Lok Sabha election? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Rahul Gandhi",
+          "count": 5301,
+          "percentage": 27.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Narendra Modi",
+          "count": 7998,
+          "percentage": 40.7,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Priyanka Gandhi",
+          "count": 306,
+          "percentage": 1.6,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Arvind Kejriwal",
+          "count": 375,
+          "percentage": 1.9,
+          "valid_percentage": null
+        },
+        "07": {
+          "text": "Mallikarjun Kharge",
+          "count": 270,
+          "percentage": 1.4,
+          "valid_percentage": null
+        },
+        "08": {
+          "text": "Nitish Kumar",
+          "count": 224,
+          "percentage": 1.1,
+          "valid_percentage": null
+        },
+        "09": {
+          "text": "Yogi Adityanath",
+          "count": 782,
+          "percentage": 4.0,
+          "valid_percentage": null
+        },
+        "11": {
+          "text": "Mamata Banerjee",
+          "count": 843,
+          "percentage": 4.3,
+          "valid_percentage": null
+        },
+        "97": {
+          "text": "Any other",
+          "count": 798,
+          "percentage": 4.1,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 2443,
+          "percentage": 12.4,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q34": {
+      "question_text": "The government should treat minorities in the same way that it treats the majority. Do you agree or disagree with this statement? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Fully agree",
+          "count": 7414,
+          "percentage": 37.7,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat agree",
+          "count": 7136,
+          "percentage": 36.3,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Somewhat disagree",
+          "count": 2614,
+          "percentage": 13.3,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Fully disagree",
+          "count": 796,
+          "percentage": 4.1,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 1703,
+          "percentage": 8.7,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q35": {
+      "question_text": "Please tell how regularly do you do the following – daily, sometimes, rarely or never? Watch news on T.V. Read the newspaper Listen to news on radio Read/watch political material on WhatsApp, Facebook,",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Daily",
+          "count": 8252,
+          "percentage": 42.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Sometimes",
+          "count": 4684,
+          "percentage": 23.8,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Rarely",
+          "count": 2581,
+          "percentage": 13.1,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Never",
+          "count": 2542,
+          "percentage": 12.9,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No Response",
+          "count": 935,
+          "percentage": 4.8,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "No Account",
+          "count": 668,
+          "percentage": 3.4,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q36": {
+      "question_text": "Do you think that the BJP of today is more corrupt than the BJP of earlier years or less corrupt than the BJP of the past? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "BJP is more corrupt today",
+          "count": 4316,
+          "percentage": 22.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "BJP was more corrupt before",
+          "count": 2412,
+          "percentage": 12.3,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "BJP has always been corrupt; no difference",
+          "count": 3218,
+          "percentage": 16.4,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "BJP has never been corrupt",
+          "count": 3367,
+          "percentage": 17.1,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/ Can’t Say",
+          "count": 6350,
+          "percentage": 32.3,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q38": {
+      "question_text": "Giving equal treatment is not enough, the government should give special treatment to Minorities. Do you agree or disagree with this statement? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Fully agree",
+          "count": 4690,
+          "percentage": 23.9,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat agree",
+          "count": 6539,
+          "percentage": 33.3,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Somewhat disagree",
+          "count": 4018,
+          "percentage": 20.4,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Fully disagree",
+          "count": 2057,
+          "percentage": 10.5,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 2359,
+          "percentage": 12.0,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q39": {
+      "question_text": "By allowing corrupt leaders to join the BJP, to what extent has it dented the image of Narendra Modi – a great extent, somewhat, not much, not at all? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "A great extent",
+          "count": 5493,
+          "percentage": 27.9,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat",
+          "count": 6545,
+          "percentage": 33.3,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Not much",
+          "count": 2388,
+          "percentage": 12.1,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Not at all",
+          "count": 1347,
+          "percentage": 6.9,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "BJP is not taking any corrupt leaders",
+          "count": 429,
+          "percentage": 2.2,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t know/ Can’t Say",
+          "count": 3461,
+          "percentage": 17.6,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q40": {
+      "question_text": "How often do you use the following – many times a day, once or twice a day, some days a week, some days a month, very rarely or never? Facebook Twitter WhatsApp Instagram YouTube N (%) N (%) N (%) N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Daily",
+          "count": 4847,
+          "percentage": 24.7,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Once or twice a day",
+          "count": 2381,
+          "percentage": 12.1,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Some days a week",
+          "count": 1472,
+          "percentage": 7.5,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Some days a month",
+          "count": 942,
+          "percentage": 4.8,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Very rarely",
+          "count": 1077,
+          "percentage": 5.5,
+          "valid_percentage": null
+        },
+        "06": {
+          "text": "Never",
+          "count": 2617,
+          "percentage": 13.3,
+          "valid_percentage": null
+        },
+        "97": {
+          "text": "No account",
+          "count": 4373,
+          "percentage": 22.2,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 1954,
+          "percentage": 9.9,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q41": {
+      "question_text": "During the last two months, which news channel did you watch the most for election related news? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Doordarshan",
+          "count": 1172,
+          "percentage": 6.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Aaj Tak/India Today/Tez/Tak",
+          "count": 2203,
+          "percentage": 11.2,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Zee",
+          "count": 1222,
+          "percentage": 6.2,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "NDTV",
+          "count": 1072,
+          "percentage": 5.4,
+          "valid_percentage": null
+        },
+        "06": {
+          "text": "ABP",
+          "count": 1562,
+          "percentage": 7.9,
+          "valid_percentage": null
+        },
+        "07": {
+          "text": "Republic",
+          "count": 359,
+          "percentage": 1.8,
+          "valid_percentage": null
+        },
+        "11": {
+          "text": "India TV",
+          "count": 275,
+          "percentage": 1.4,
+          "valid_percentage": null
+        },
+        "13": {
+          "text": "News",
+          "count": 24,
+          "percentage": 392.0,
+          "valid_percentage": null
+        },
+        "20": {
+          "text": "ETV",
+          "count": 370,
+          "percentage": 1.9,
+          "valid_percentage": null
+        },
+        "97": {
+          "text": "Any other news channel not given above (Specify)",
+          "count": 1974,
+          "percentage": 10.0,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Can’t say/ Don’t Know",
+          "count": 1754,
+          "percentage": 8.9,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Did not watch any channel",
+          "count": 4015,
+          "percentage": 20.4,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q42": {
+      "question_text": "Do you think that the BJP led NDA government should get another chance? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "02": {
+          "text": "Yes",
+          "count": 9117,
+          "percentage": 46.4,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t know",
+          "count": 2952,
+          "percentage": 15.0,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q43a": {
+      "question_text": "(If 1 in Q42) Why shouldn’t the BJP get another chance? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Increasing unemployment",
+          "count": 2064,
+          "percentage": 10.5,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Falling/decreasing income",
+          "count": 559,
+          "percentage": 2.8,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Price rise",
+          "count": 2310,
+          "percentage": 11.7,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Favouring big business/particular section of people",
+          "count": 368,
+          "percentage": 1.9,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Increasing corruption",
+          "count": 462,
+          "percentage": 2.3,
+          "valid_percentage": null
+        },
+        "08": {
+          "text": "Poor governance",
+          "count": 445,
+          "percentage": 2.3,
+          "valid_percentage": null
+        },
+        "13": {
+          "text": "Growing communalism/religious discrimination",
+          "count": 377,
+          "percentage": 1.9,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 248,
+          "percentage": 1.3,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable",
+          "count": 12070,
+          "percentage": 61.4,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q43b": {
+      "question_text": "(If 2 in Q42) Why should the BJP led government get another chance? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Governed the country well",
+          "count": 1367,
+          "percentage": 7.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Good policies and welfare schemes",
+          "count": 1019,
+          "percentage": 5.2,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Better for strengthening Indian civilisation",
+          "count": 303,
+          "percentage": 1.5,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Maintaining law and order/national security",
+          "count": 283,
+          "percentage": 1.4,
+          "valid_percentage": null
+        },
+        "06": {
+          "text": "Upliftment of poor, SCs, STs and OBCs",
+          "count": 251,
+          "percentage": 1.3,
+          "valid_percentage": null
+        },
+        "07": {
+          "text": "For the development of the country",
+          "count": 1926,
+          "percentage": 9.8,
+          "valid_percentage": null
+        },
+        "08": {
+          "text": "Due to leadership of Narendra Modi",
+          "count": 1774,
+          "percentage": 9.0,
+          "valid_percentage": null
+        },
+        "09": {
+          "text": "For further economic growth",
+          "count": 604,
+          "percentage": 3.1,
+          "valid_percentage": null
+        },
+        "10": {
+          "text": "Better than the available options",
+          "count": 474,
+          "percentage": 2.4,
+          "valid_percentage": null
+        },
+        "11": {
+          "text": "Removing Article",
+          "count": 370,
+          "percentage": 118.0,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 303,
+          "percentage": 1.5,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not Applicable",
+          "count": 10546,
+          "percentage": 53.6,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Z2": {
+      "question_text": "Gender N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "1": {
+          "text": "Male",
+          "count": 10011,
+          "percentage": 50.9,
+          "valid_percentage": null
+        },
+        "2": {
+          "text": "Female",
+          "count": 9582,
+          "percentage": 48.7,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Z3": {
+      "question_text": "Up to what level have you studied? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Non-literate (Can’t read or write a simple statement in any language)",
+          "count": 2864,
+          "percentage": 14.6,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Less than Primary",
+          "count": 1202,
+          "percentage": 6.1,
+          "valid_percentage": null
+        },
+        "09": {
+          "text": "Pursuing Graduation",
+          "count": 899,
+          "percentage": 4.6,
+          "valid_percentage": null
+        },
+        "10": {
+          "text": "Graduation completed",
+          "count": 2144,
+          "percentage": 10.9,
+          "valid_percentage": null
+        },
+        "11": {
+          "text": "Post-Graduation completed",
+          "count": 631,
+          "percentage": 3.2,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 350,
+          "percentage": 1.8,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Z4": {
+      "question_text": "Are you married? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "02": {
+          "text": "Yes",
+          "count": 16086,
+          "percentage": 81.8,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Widowed",
+          "count": 732,
+          "percentage": 3.7,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Did not reveal",
+          "count": 278,
+          "percentage": 1.4,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Z5a": {
+      "question_text": "What is your main occupation? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Higher Professionals",
+          "count": 575,
+          "percentage": 2.9,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Lower Professionals",
+          "count": 714,
+          "percentage": 3.6,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Government Clerical Jobs",
+          "count": 289,
+          "percentage": 1.5,
+          "valid_percentage": null
+        },
+        "07": {
+          "text": "Big and Medium Traders",
+          "count": 517,
+          "percentage": 2.6,
+          "valid_percentage": null
+        },
+        "08": {
+          "text": "Small Trader",
+          "count": 864,
+          "percentage": 4.4,
+          "valid_percentage": null
+        },
+        "09": {
+          "text": "Small/Temporary Business",
+          "count": 668,
+          "percentage": 3.4,
+          "valid_percentage": null
+        },
+        "10": {
+          "text": "Service/Service Area",
+          "count": 397,
+          "percentage": 2.0,
+          "valid_percentage": null
+        },
+        "11": {
+          "text": "Skilled Workersr",
+          "count": 961,
+          "percentage": 4.9,
+          "valid_percentage": null
+        },
+        "12": {
+          "text": "Semi-skilled workers",
+          "count": 394,
+          "percentage": 2.0,
+          "valid_percentage": null
+        },
+        "13": {
+          "text": "Wage labourer (non-agriculture)",
+          "count": 888,
+          "percentage": 4.5,
+          "valid_percentage": null
+        },
+        "14": {
+          "text": "Farmer",
+          "count": 2282,
+          "percentage": 11.6,
+          "valid_percentage": null
+        },
+        "15": {
+          "text": "Agricultural Labourer",
+          "count": 1320,
+          "percentage": 6.7,
+          "valid_percentage": null
+        },
+        "16": {
+          "text": "Dairy/Fish/Poultry/Animal Husbandry work",
+          "count": 231,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "17": {
+          "text": "Student but doing part time job",
+          "count": 235,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "18": {
+          "text": "Housewife/househusband but doing part time job",
+          "count": 1294,
+          "percentage": 6.6,
+          "valid_percentage": null
+        },
+        "19": {
+          "text": "Student",
+          "count": 1063,
+          "percentage": 5.4,
+          "valid_percentage": null
+        },
+        "20": {
+          "text": "Housewife/househusband",
+          "count": 4528,
+          "percentage": 23.0,
+          "valid_percentage": null
+        },
+        "21": {
+          "text": "Unemployed or looking for employment",
+          "count": 782,
+          "percentage": 4.0,
+          "valid_percentage": null
+        },
+        "97": {
+          "text": "Any other",
+          "count": 529,
+          "percentage": 2.7,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Did not tell",
+          "count": 779,
+          "percentage": 4.0,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Z5b": {
+      "question_text": "Are you the main earner of your household? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "02": {
+          "text": "Yes",
+          "count": 9307,
+          "percentage": 47.3,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 737,
+          "percentage": 3.7,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Z5c": {
+      "question_text": "(If no in Z5a) What is the occupation of the main earner of your household? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Higher Professionals",
+          "count": 219,
+          "percentage": 1.1,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Lower Professionals",
+          "count": 443,
+          "percentage": 2.3,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Government Clerical Jobs",
+          "count": 268,
+          "percentage": 1.4,
+          "valid_percentage": null
+        },
+        "07": {
+          "text": "Big and Medium Traders",
+          "count": 490,
+          "percentage": 2.5,
+          "valid_percentage": null
+        },
+        "08": {
+          "text": "Small Trader",
+          "count": 758,
+          "percentage": 3.9,
+          "valid_percentage": null
+        },
+        "09": {
+          "text": "Small/Temporary Business",
+          "count": 571,
+          "percentage": 2.9,
+          "valid_percentage": null
+        },
+        "10": {
+          "text": "Service/Service Area",
+          "count": 267,
+          "percentage": 1.4,
+          "valid_percentage": null
+        },
+        "11": {
+          "text": "Skilled Workersr",
+          "count": 801,
+          "percentage": 4.1,
+          "valid_percentage": null
+        },
+        "12": {
+          "text": "Semi-skilled workers",
+          "count": 230,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "13": {
+          "text": "Wage labourer (non-agriculture)",
+          "count": 715,
+          "percentage": 3.6,
+          "valid_percentage": null
+        },
+        "14": {
+          "text": "Farmer",
+          "count": 2194,
+          "percentage": 11.2,
+          "valid_percentage": null
+        },
+        "15": {
+          "text": "Agricultural Labourer",
+          "count": 868,
+          "percentage": 4.4,
+          "valid_percentage": null
+        },
+        "20": {
+          "text": "Housewife/househusband",
+          "count": 239,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "97": {
+          "text": "Any other",
+          "count": 317,
+          "percentage": 1.6,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Did not tell",
+          "count": 441,
+          "percentage": 2.2,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable",
+          "count": 10044,
+          "percentage": 51.1,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Z6": {
+      "question_text": "(If option 14 to 16 in Z5a and Z5c) Please tell me whether you or anyone in your family has benefitted from the following schemes? a:  PM Kisan Sanman Nidhi Yojana (PM-KISAN) N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Benefitted",
+          "count": 3038,
+          "percentage": 15.4,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Not benefitted",
+          "count": 1849,
+          "percentage": 9.4,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know",
+          "count": 774,
+          "percentage": 3.9,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not Applicable",
+          "count": 14002,
+          "percentage": 71.2,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Z7": {
+      "question_text": "What is your Caste/Jaati biradari/tribe name? N (%) 010 Brahmins 911 4.6",
+      "total_responses": 19663,
+      "responses": {
+        "121": {
+          "text": "Marathas",
+          "count": 371,
+          "percentage": 1.9,
+          "valid_percentage": null
+        },
+        "201": {
+          "text": "Thevar",
+          "count": 213,
+          "percentage": 1.1,
+          "valid_percentage": null
+        },
+        "231": {
+          "text": "Vanniyars",
+          "count": 266,
+          "percentage": 1.4,
+          "valid_percentage": null
+        },
+        "265": {
+          "text": "Kshatriya",
+          "count": 229,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "520": {
+          "text": "Pasi: Pasi, Tarmali",
+          "count": 196,
+          "percentage": 1.0,
+          "valid_percentage": null
+        },
+        "799": {
+          "text": "Muslim No Caste/Other Muslims",
+          "count": 205,
+          "percentage": 1.0,
+          "valid_percentage": null
+        },
+        "995": {
+          "text": "Hindu no caste",
+          "count": 192,
+          "percentage": 1.0,
+          "valid_percentage": null
+        },
+        "998": {
+          "text": "No religion no caste (Only when Respondent says so)",
+          "count": 2960,
+          "percentage": 15.1,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Z8": {
+      "question_text": "And what caste group do you belong to - SC, ST, OBC or General? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Scheduled Caste (SC)",
+          "count": 3323,
+          "percentage": 16.9,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Scheduled Tribe (ST)",
+          "count": 1594,
+          "percentage": 8.1,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Other Backward Caste (OBC)",
+          "count": 7716,
+          "percentage": 39.2,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "General",
+          "count": 5272,
+          "percentage": 26.8,
+          "valid_percentage": null
+        },
+        "97": {
+          "text": "Others",
+          "count": 633,
+          "percentage": 3.2,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t know",
+          "count": 1124,
+          "percentage": 5.7,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Z9": {
+      "question_text": "Which religion do you belong to? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Hindu",
+          "count": 15737,
+          "percentage": 80.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Muslim",
+          "count": 2727,
+          "percentage": 13.9,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Christian",
+          "count": 455,
+          "percentage": 2.3,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Sikh",
+          "count": 382,
+          "percentage": 1.9,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Z10": {
+      "question_text": "Area/locality N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Village",
+          "count": 13567,
+          "percentage": 69.0,
+          "valid_percentage": null
+        },
+        "07": {
+          "text": "Kuccha house",
+          "count": 218,
+          "percentage": 1.1,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable",
+          "count": 13567,
+          "percentage": 69.0,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Z11": {
+      "question_text": "In normal circumstances, what is your monthly household expenditure? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "98": {
+          "text": "No answer",
+          "count": 1382,
+          "percentage": 7.0,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Z13": {
+      "question_text": "What’s your monthly household income after putting together the income of all members? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "98": {
+          "text": "No answer",
+          "count": 1553,
+          "percentage": 7.9,
+          "valid_percentage": null
+        }
+      }
+    }
+  },
+  "summary_stats": {},
+  "party_data": {},
+  "demographic_breakdown": {},
+  "key_metrics": {},
+  "voting_behavior": {
+    "Q1": {
+      "question_text": "While talking to people about the recent Lok Sabha election, we found that some people were not able to vote. How about you – were you able to vote or not? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "1": {
+          "text": "Not able to vote",
+          "count": 1270,
+          "percentage": 6.5,
+          "valid_percentage": null
+        },
+        "2": {
+          "text": "Able to vote",
+          "count": 18393,
+          "percentage": 93.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q2": {
+      "question_text": "(If option 2 in Q1) When did you decide whom to vote for – on the day of voting, a day or two before voting, during the campaign, after announcement of candidates or even before that? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "On the day of voting",
+          "count": 2591,
+          "percentage": 13.2,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "A day or two before voting",
+          "count": 2465,
+          "percentage": 12.5,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "During the campaign",
+          "count": 3801,
+          "percentage": 19.3,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "After the announcement of candidates",
+          "count": 3809,
+          "percentage": 19.4,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Even before announcement of candidates",
+          "count": 5059,
+          "percentage": 25.7,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 669,
+          "percentage": 3.4,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable",
+          "count": 1270,
+          "percentage": 6.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q3": {
+      "question_text": "(If option 2 in Q1) People have different considerations while deciding whom to vote for. In this election what mattered to you more – party or candidate? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Party",
+          "count": 9170,
+          "percentage": 46.6,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Candidate",
+          "count": 6664,
+          "percentage": 33.9,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "PM candidate",
+          "count": 1763,
+          "percentage": 9.0,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 641,
+          "percentage": 3.3,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable",
+          "count": 1270,
+          "percentage": 6.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q4": {
+      "question_text": "(If option 2 in Q1) Which party did you vote for? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "001": {
+          "text": "Indian National Congress",
+          "count": 3897,
+          "percentage": 19.8,
+          "valid_percentage": null
+        },
+        "002": {
+          "text": "Bharatiya Janta Party",
+          "count": 6724,
+          "percentage": 34.2,
+          "valid_percentage": null
+        },
+        "003": {
+          "text": "Bahujan Samaj Party",
+          "count": 375,
+          "percentage": 1.9,
+          "valid_percentage": null
+        },
+        "004": {
+          "text": "Aam Adami Party",
+          "count": 213,
+          "percentage": 1.1,
+          "valid_percentage": null
+        },
+        "005": {
+          "text": "Communist Party of India-Marxist",
+          "count": 382,
+          "percentage": 1.9,
+          "valid_percentage": null
+        },
+        "007": {
+          "text": "Yuvajana Sramika Rythu Congress Party",
+          "count": 455,
+          "percentage": 2.3,
+          "valid_percentage": null
+        },
+        "008": {
+          "text": "Telegu Desam Party",
+          "count": 444,
+          "percentage": 2.3,
+          "valid_percentage": null
+        },
+        "019": {
+          "text": "Rashtriya Janata Dal (RJD)",
+          "count": 326,
+          "percentage": 1.7,
+          "valid_percentage": null
+        },
+        "072": {
+          "text": "Biju Janata Dal",
+          "count": 309,
+          "percentage": 1.6,
+          "valid_percentage": null
+        },
+        "086": {
+          "text": "All India Anna Dravida Munnetra Kazhagam",
+          "count": 233,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "087": {
+          "text": "Dravida Munnetra Kazhagam",
+          "count": 241,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "095": {
+          "text": "Pattali Makkal Katchi",
+          "count": 199,
+          "percentage": 1.0,
+          "valid_percentage": null
+        },
+        "102": {
+          "text": "Naam Tamilar Katchi",
+          "count": 192,
+          "percentage": 1.0,
+          "valid_percentage": null
+        },
+        "111": {
+          "text": "Samajwadi Party",
+          "count": 968,
+          "percentage": 4.9,
+          "valid_percentage": null
+        },
+        "112": {
+          "text": "All India Trinamool Congress",
+          "count": 1000,
+          "percentage": 5.1,
+          "valid_percentage": null
+        },
+        "995": {
+          "text": "NOTA",
+          "count": 211,
+          "percentage": 1.1,
+          "valid_percentage": null
+        },
+        "999": {
+          "text": "Not applicable",
+          "count": 1270,
+          "percentage": 6.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q4a": {
+      "question_text": "Would you say that the party you voted for was the one you really wanted to vote, or you voted for the party because there was no good alternative available? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "I really wanted to vote for this party only",
+          "count": 15239,
+          "percentage": 77.5,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 905,
+          "percentage": 4.6,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable",
+          "count": 1270,
+          "percentage": 6.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q5": {
+      "question_text": "(If option 2 in Q1) In deciding whom to vote for, whose opinion mattered to you the most? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "00": {
+          "text": "No one, I voted on my own",
+          "count": 10297,
+          "percentage": 52.4,
+          "valid_percentage": null
+        },
+        "01": {
+          "text": "Husband/wife",
+          "count": 1475,
+          "percentage": 7.5,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Parents",
+          "count": 698,
+          "percentage": 3.5,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Other family members",
+          "count": 2401,
+          "percentage": 12.2,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Caste/ Community leaders",
+          "count": 975,
+          "percentage": 5.0,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Religious leaders/Guru, Baba, Maulvi, Padre",
+          "count": 237,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "06": {
+          "text": "Friends/neighbours",
+          "count": 597,
+          "percentage": 3.0,
+          "valid_percentage": null
+        },
+        "07": {
+          "text": "Co-workers/colleagues",
+          "count": 291,
+          "percentage": 1.5,
+          "valid_percentage": null
+        },
+        "08": {
+          "text": "Local political leader",
+          "count": 593,
+          "percentage": 3.0,
+          "valid_percentage": null
+        },
+        "97": {
+          "text": "Others",
+          "count": 449,
+          "percentage": 2.3,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know",
+          "count": 379,
+          "percentage": 1.9,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable",
+          "count": 1270,
+          "percentage": 6.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q6": {
+      "question_text": "(If option 1 in Q1) Why were you not able to vote in the recently held Lok Sabha election? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "I was not in my village/city.",
+          "count": 474,
+          "percentage": 2.4,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "I was ill.",
+          "count": 407,
+          "percentage": 2.1,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable",
+          "count": 18393,
+          "percentage": 93.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q8a": {
+      "question_text": "Now let us talk about the election campaign during this election. How interested were you in the election campaign this time – a great deal, somewhat or not at all? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Great deal",
+          "count": 5638,
+          "percentage": 28.7,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat",
+          "count": 8343,
+          "percentage": 42.4,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Not at all",
+          "count": 4439,
+          "percentage": 22.6,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 1242,
+          "percentage": 6.3,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q13": {
+      "question_text": "Please tell me how much trust you have in the following. Is it a great deal of trust, some trust, not much trust or no trust at all? a: Supreme Court B: Political Parties c: Indian Media d: Election Commission of",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Great deal",
+          "count": 12003,
+          "percentage": 61.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Some trust",
+          "count": 4306,
+          "percentage": 21.9,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Not much",
+          "count": 1196,
+          "percentage": 6.1,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Not at all",
+          "count": 656,
+          "percentage": 3.3,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q17": {
+      "question_text": "What mattered to you more while deciding which party to vote for – the work done by central government or the work done by your state government? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Central government",
+          "count": 4324,
+          "percentage": 22.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "State government",
+          "count": 4365,
+          "percentage": 22.2,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Both governments equally",
+          "count": 7889,
+          "percentage": 40.1,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Neither government",
+          "count": 1730,
+          "percentage": 8.8,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Did not respond",
+          "count": 1355,
+          "percentage": 6.9,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q18": {
+      "question_text": "Now, I will read out a statement. Please tell me whether you agree with it or disagree with it: We should have a strong leader who does not have to bother about elections? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Fully agree",
+          "count": 6700,
+          "percentage": 34.1,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat agree",
+          "count": 6508,
+          "percentage": 33.1,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Somewhat disagree",
+          "count": 2780,
+          "percentage": 14.1,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Fully disagree",
+          "count": 1540,
+          "percentage": 7.8,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 2134,
+          "percentage": 10.9,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q24": {
+      "question_text": "To what extent your decision about which party or candidate to vote for depend on who you want to see as India’s Prime Minister – to a great extent, somewhat, not much or not at all? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "A great extent",
+          "count": 5186,
+          "percentage": 26.4,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat",
+          "count": 6614,
+          "percentage": 33.6,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Not much",
+          "count": 3812,
+          "percentage": 19.4,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Not at all",
+          "count": 2014,
+          "percentage": 10.2,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t know/ Can’t Say",
+          "count": 2036,
+          "percentage": 10.4,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q25a": {
+      "question_text": "How much trust do you have in Electronic Voting Machines (EVM) – a lot of trust, some trust, no trust at all? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "A lot of trust",
+          "count": 6101,
+          "percentage": 31.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Some trust",
+          "count": 8505,
+          "percentage": 43.3,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "No trust at all",
+          "count": 3275,
+          "percentage": 16.7,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/ Can’t Say",
+          "count": 1782,
+          "percentage": 9.1,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q25b": {
+      "question_text": "Compared to five years ago, do you think your trust in Electronic Voting Machine (EVM) has increased or decreased? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Increased",
+          "count": 6433,
+          "percentage": 32.7,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Decreased",
+          "count": 5911,
+          "percentage": 30.1,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Remained Same",
+          "count": 5529,
+          "percentage": 28.1,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 1789,
+          "percentage": 9.1,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q31": {
+      "question_text": "If Narendra Modi was not the BJP’s Prime Ministerial candidate, would you have still voted for the same party as you have done or your decision would have changed? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Would have voted for the same party",
+          "count": 9468,
+          "percentage": 48.2,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Would have voted for a different party",
+          "count": 4496,
+          "percentage": 22.9,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Not sure about voting choice",
+          "count": 666,
+          "percentage": 3.4,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 3763,
+          "percentage": 19.1,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable/Did not vote",
+          "count": 1270,
+          "percentage": 6.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q33": {
+      "question_text": "Who do you want to see as the Prime Minister after this Lok Sabha election? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Rahul Gandhi",
+          "count": 5301,
+          "percentage": 27.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Narendra Modi",
+          "count": 7998,
+          "percentage": 40.7,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Priyanka Gandhi",
+          "count": 306,
+          "percentage": 1.6,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Arvind Kejriwal",
+          "count": 375,
+          "percentage": 1.9,
+          "valid_percentage": null
+        },
+        "07": {
+          "text": "Mallikarjun Kharge",
+          "count": 270,
+          "percentage": 1.4,
+          "valid_percentage": null
+        },
+        "08": {
+          "text": "Nitish Kumar",
+          "count": 224,
+          "percentage": 1.1,
+          "valid_percentage": null
+        },
+        "09": {
+          "text": "Yogi Adityanath",
+          "count": 782,
+          "percentage": 4.0,
+          "valid_percentage": null
+        },
+        "11": {
+          "text": "Mamata Banerjee",
+          "count": 843,
+          "percentage": 4.3,
+          "valid_percentage": null
+        },
+        "97": {
+          "text": "Any other",
+          "count": 798,
+          "percentage": 4.1,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 2443,
+          "percentage": 12.4,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q41": {
+      "question_text": "During the last two months, which news channel did you watch the most for election related news? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Doordarshan",
+          "count": 1172,
+          "percentage": 6.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Aaj Tak/India Today/Tez/Tak",
+          "count": 2203,
+          "percentage": 11.2,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Zee",
+          "count": 1222,
+          "percentage": 6.2,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "NDTV",
+          "count": 1072,
+          "percentage": 5.4,
+          "valid_percentage": null
+        },
+        "06": {
+          "text": "ABP",
+          "count": 1562,
+          "percentage": 7.9,
+          "valid_percentage": null
+        },
+        "07": {
+          "text": "Republic",
+          "count": 359,
+          "percentage": 1.8,
+          "valid_percentage": null
+        },
+        "11": {
+          "text": "India TV",
+          "count": 275,
+          "percentage": 1.4,
+          "valid_percentage": null
+        },
+        "13": {
+          "text": "News",
+          "count": 24,
+          "percentage": 392.0,
+          "valid_percentage": null
+        },
+        "20": {
+          "text": "ETV",
+          "count": 370,
+          "percentage": 1.9,
+          "valid_percentage": null
+        },
+        "97": {
+          "text": "Any other news channel not given above (Specify)",
+          "count": 1974,
+          "percentage": 10.0,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Can’t say/ Don’t Know",
+          "count": 1754,
+          "percentage": 8.9,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Did not watch any channel",
+          "count": 4015,
+          "percentage": 20.4,
+          "valid_percentage": null
+        }
+      }
+    }
+  },
+  "party_preferences": {
+    "Q2": {
+      "question_text": "(If option 2 in Q1) When did you decide whom to vote for – on the day of voting, a day or two before voting, during the campaign, after announcement of candidates or even before that? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "On the day of voting",
+          "count": 2591,
+          "percentage": 13.2,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "A day or two before voting",
+          "count": 2465,
+          "percentage": 12.5,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "During the campaign",
+          "count": 3801,
+          "percentage": 19.3,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "After the announcement of candidates",
+          "count": 3809,
+          "percentage": 19.4,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Even before announcement of candidates",
+          "count": 5059,
+          "percentage": 25.7,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 669,
+          "percentage": 3.4,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable",
+          "count": 1270,
+          "percentage": 6.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q3": {
+      "question_text": "(If option 2 in Q1) People have different considerations while deciding whom to vote for. In this election what mattered to you more – party or candidate? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Party",
+          "count": 9170,
+          "percentage": 46.6,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Candidate",
+          "count": 6664,
+          "percentage": 33.9,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "PM candidate",
+          "count": 1763,
+          "percentage": 9.0,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 641,
+          "percentage": 3.3,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable",
+          "count": 1270,
+          "percentage": 6.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q4": {
+      "question_text": "(If option 2 in Q1) Which party did you vote for? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "001": {
+          "text": "Indian National Congress",
+          "count": 3897,
+          "percentage": 19.8,
+          "valid_percentage": null
+        },
+        "002": {
+          "text": "Bharatiya Janta Party",
+          "count": 6724,
+          "percentage": 34.2,
+          "valid_percentage": null
+        },
+        "003": {
+          "text": "Bahujan Samaj Party",
+          "count": 375,
+          "percentage": 1.9,
+          "valid_percentage": null
+        },
+        "004": {
+          "text": "Aam Adami Party",
+          "count": 213,
+          "percentage": 1.1,
+          "valid_percentage": null
+        },
+        "005": {
+          "text": "Communist Party of India-Marxist",
+          "count": 382,
+          "percentage": 1.9,
+          "valid_percentage": null
+        },
+        "007": {
+          "text": "Yuvajana Sramika Rythu Congress Party",
+          "count": 455,
+          "percentage": 2.3,
+          "valid_percentage": null
+        },
+        "008": {
+          "text": "Telegu Desam Party",
+          "count": 444,
+          "percentage": 2.3,
+          "valid_percentage": null
+        },
+        "019": {
+          "text": "Rashtriya Janata Dal (RJD)",
+          "count": 326,
+          "percentage": 1.7,
+          "valid_percentage": null
+        },
+        "072": {
+          "text": "Biju Janata Dal",
+          "count": 309,
+          "percentage": 1.6,
+          "valid_percentage": null
+        },
+        "086": {
+          "text": "All India Anna Dravida Munnetra Kazhagam",
+          "count": 233,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "087": {
+          "text": "Dravida Munnetra Kazhagam",
+          "count": 241,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "095": {
+          "text": "Pattali Makkal Katchi",
+          "count": 199,
+          "percentage": 1.0,
+          "valid_percentage": null
+        },
+        "102": {
+          "text": "Naam Tamilar Katchi",
+          "count": 192,
+          "percentage": 1.0,
+          "valid_percentage": null
+        },
+        "111": {
+          "text": "Samajwadi Party",
+          "count": 968,
+          "percentage": 4.9,
+          "valid_percentage": null
+        },
+        "112": {
+          "text": "All India Trinamool Congress",
+          "count": 1000,
+          "percentage": 5.1,
+          "valid_percentage": null
+        },
+        "995": {
+          "text": "NOTA",
+          "count": 211,
+          "percentage": 1.1,
+          "valid_percentage": null
+        },
+        "999": {
+          "text": "Not applicable",
+          "count": 1270,
+          "percentage": 6.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q4a": {
+      "question_text": "Would you say that the party you voted for was the one you really wanted to vote, or you voted for the party because there was no good alternative available? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "I really wanted to vote for this party only",
+          "count": 15239,
+          "percentage": 77.5,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 905,
+          "percentage": 4.6,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable",
+          "count": 1270,
+          "percentage": 6.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q10": {
+      "question_text": "Are you satisfied or dissatisfied with the performance of the BJP led NDA government at the Centre over the last five years? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Fully satisfied",
+          "count": 4527,
+          "percentage": 23.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat satisfied",
+          "count": 7080,
+          "percentage": 36.0,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Somewhat dissatisfied",
+          "count": 3669,
+          "percentage": 18.7,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Fully dissatisfied",
+          "count": 3434,
+          "percentage": 17.5,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 953,
+          "percentage": 4.8,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q14a": {
+      "question_text": "Is there any political party you feel close to? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "02": {
+          "text": "Yes",
+          "count": 8753,
+          "percentage": 44.5,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Did not respond",
+          "count": 2452,
+          "percentage": 12.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q14b": {
+      "question_text": "(If 2 in Q14a) Which party? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Congress/INC",
+          "count": 2045,
+          "percentage": 10.4,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "BJP/ Bharatiya Janata Party",
+          "count": 3784,
+          "percentage": 19.2,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "BSP/ Bahujan Samaj Party",
+          "count": 273,
+          "percentage": 1.4,
+          "valid_percentage": null
+        },
+        "13": {
+          "text": "All India Trinamool Congress/AITC",
+          "count": 486,
+          "percentage": 2.5,
+          "valid_percentage": null
+        },
+        "36": {
+          "text": "Samajwadi Party / SP",
+          "count": 290,
+          "percentage": 1.5,
+          "valid_percentage": null
+        },
+        "997": {
+          "text": "Other regional parties",
+          "count": 256,
+          "percentage": 1.3,
+          "valid_percentage": null
+        },
+        "998": {
+          "text": "No response/Undecided",
+          "count": 240,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "999": {
+          "text": "Not applicable",
+          "count": 10910,
+          "percentage": 55.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q17": {
+      "question_text": "What mattered to you more while deciding which party to vote for – the work done by central government or the work done by your state government? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Central government",
+          "count": 4324,
+          "percentage": 22.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "State government",
+          "count": 4365,
+          "percentage": 22.2,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Both governments equally",
+          "count": 7889,
+          "percentage": 40.1,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Neither government",
+          "count": 1730,
+          "percentage": 8.8,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Did not respond",
+          "count": 1355,
+          "percentage": 6.9,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q24": {
+      "question_text": "To what extent your decision about which party or candidate to vote for depend on who you want to see as India’s Prime Minister – to a great extent, somewhat, not much or not at all? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "A great extent",
+          "count": 5186,
+          "percentage": 26.4,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat",
+          "count": 6614,
+          "percentage": 33.6,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Not much",
+          "count": 3812,
+          "percentage": 19.4,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Not at all",
+          "count": 2014,
+          "percentage": 10.2,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t know/ Can’t Say",
+          "count": 2036,
+          "percentage": 10.4,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q28": {
+      "question_text": "Recently a number of Opposition leaders have been arrested on charges of corruption but hardly any leader of the BJP has been arrested on similar grounds.  Keeping this in mind would you say that leaders of the BJP are less corrupt than the leaders of Opposition parties or are",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Opposition leaders arrested due to political reasons",
+          "count": 8612,
+          "percentage": 43.8,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "BJP leaders are less corrupt",
+          "count": 4512,
+          "percentage": 22.9,
+          "valid_percentage": null
+        },
+        "97": {
+          "text": "Any other",
+          "count": 324,
+          "percentage": 1.6,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/ Can’t Say",
+          "count": 6215,
+          "percentage": 31.6,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q31": {
+      "question_text": "If Narendra Modi was not the BJP’s Prime Ministerial candidate, would you have still voted for the same party as you have done or your decision would have changed? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Would have voted for the same party",
+          "count": 9468,
+          "percentage": 48.2,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Would have voted for a different party",
+          "count": 4496,
+          "percentage": 22.9,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Not sure about voting choice",
+          "count": 666,
+          "percentage": 3.4,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 3763,
+          "percentage": 19.1,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable/Did not vote",
+          "count": 1270,
+          "percentage": 6.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q36": {
+      "question_text": "Do you think that the BJP of today is more corrupt than the BJP of earlier years or less corrupt than the BJP of the past? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "BJP is more corrupt today",
+          "count": 4316,
+          "percentage": 22.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "BJP was more corrupt before",
+          "count": 2412,
+          "percentage": 12.3,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "BJP has always been corrupt; no difference",
+          "count": 3218,
+          "percentage": 16.4,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "BJP has never been corrupt",
+          "count": 3367,
+          "percentage": 17.1,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/ Can’t Say",
+          "count": 6350,
+          "percentage": 32.3,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q39": {
+      "question_text": "By allowing corrupt leaders to join the BJP, to what extent has it dented the image of Narendra Modi – a great extent, somewhat, not much, not at all? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "A great extent",
+          "count": 5493,
+          "percentage": 27.9,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat",
+          "count": 6545,
+          "percentage": 33.3,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Not much",
+          "count": 2388,
+          "percentage": 12.1,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Not at all",
+          "count": 1347,
+          "percentage": 6.9,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "BJP is not taking any corrupt leaders",
+          "count": 429,
+          "percentage": 2.2,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t know/ Can’t Say",
+          "count": 3461,
+          "percentage": 17.6,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q42": {
+      "question_text": "Do you think that the BJP led NDA government should get another chance? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "02": {
+          "text": "Yes",
+          "count": 9117,
+          "percentage": 46.4,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t know",
+          "count": 2952,
+          "percentage": 15.0,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q43a": {
+      "question_text": "(If 1 in Q42) Why shouldn’t the BJP get another chance? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Increasing unemployment",
+          "count": 2064,
+          "percentage": 10.5,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Falling/decreasing income",
+          "count": 559,
+          "percentage": 2.8,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Price rise",
+          "count": 2310,
+          "percentage": 11.7,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Favouring big business/particular section of people",
+          "count": 368,
+          "percentage": 1.9,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Increasing corruption",
+          "count": 462,
+          "percentage": 2.3,
+          "valid_percentage": null
+        },
+        "08": {
+          "text": "Poor governance",
+          "count": 445,
+          "percentage": 2.3,
+          "valid_percentage": null
+        },
+        "13": {
+          "text": "Growing communalism/religious discrimination",
+          "count": 377,
+          "percentage": 1.9,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 248,
+          "percentage": 1.3,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable",
+          "count": 12070,
+          "percentage": 61.4,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q43b": {
+      "question_text": "(If 2 in Q42) Why should the BJP led government get another chance? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Governed the country well",
+          "count": 1367,
+          "percentage": 7.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Good policies and welfare schemes",
+          "count": 1019,
+          "percentage": 5.2,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Better for strengthening Indian civilisation",
+          "count": 303,
+          "percentage": 1.5,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Maintaining law and order/national security",
+          "count": 283,
+          "percentage": 1.4,
+          "valid_percentage": null
+        },
+        "06": {
+          "text": "Upliftment of poor, SCs, STs and OBCs",
+          "count": 251,
+          "percentage": 1.3,
+          "valid_percentage": null
+        },
+        "07": {
+          "text": "For the development of the country",
+          "count": 1926,
+          "percentage": 9.8,
+          "valid_percentage": null
+        },
+        "08": {
+          "text": "Due to leadership of Narendra Modi",
+          "count": 1774,
+          "percentage": 9.0,
+          "valid_percentage": null
+        },
+        "09": {
+          "text": "For further economic growth",
+          "count": 604,
+          "percentage": 3.1,
+          "valid_percentage": null
+        },
+        "10": {
+          "text": "Better than the available options",
+          "count": 474,
+          "percentage": 2.4,
+          "valid_percentage": null
+        },
+        "11": {
+          "text": "Removing Article",
+          "count": 370,
+          "percentage": 118.0,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 303,
+          "percentage": 1.5,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not Applicable",
+          "count": 10546,
+          "percentage": 53.6,
+          "valid_percentage": null
+        }
+      }
+    }
+  },
+  "government_satisfaction": {
+    "Q10": {
+      "question_text": "Are you satisfied or dissatisfied with the performance of the BJP led NDA government at the Centre over the last five years? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Fully satisfied",
+          "count": 4527,
+          "percentage": 23.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat satisfied",
+          "count": 7080,
+          "percentage": 36.0,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Somewhat dissatisfied",
+          "count": 3669,
+          "percentage": 18.7,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Fully dissatisfied",
+          "count": 3434,
+          "percentage": 17.5,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 953,
+          "percentage": 4.8,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q11a": {
+      "question_text": "Which is the one work done by the central government in the last five years that you have liked the most? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Creation of employment opportunities",
+          "count": 1095,
+          "percentage": 5.6,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Reduction of poverty",
+          "count": 1261,
+          "percentage": 6.4,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Construction of Ram Mandir",
+          "count": 4410,
+          "percentage": 22.4,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Strengthening Indian culture",
+          "count": 362,
+          "percentage": 1.8,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Promoting Hindutva/ Sanatan Dharma",
+          "count": 820,
+          "percentage": 4.2,
+          "valid_percentage": null
+        },
+        "06": {
+          "text": "Helping Economically Weaker Sections",
+          "count": 631,
+          "percentage": 3.2,
+          "valid_percentage": null
+        },
+        "07": {
+          "text": "Promoting India’s international/global image",
+          "count": 656,
+          "percentage": 3.3,
+          "valid_percentage": null
+        },
+        "09": {
+          "text": "Dealing with corruption",
+          "count": 440,
+          "percentage": 2.2,
+          "valid_percentage": null
+        },
+        "11": {
+          "text": "Taking initiative for development",
+          "count": 984,
+          "percentage": 5.0,
+          "valid_percentage": null
+        },
+        "12": {
+          "text": "Creating better infrastructure",
+          "count": 354,
+          "percentage": 1.8,
+          "valid_percentage": null
+        },
+        "15": {
+          "text": "Improving in supply of drinking water",
+          "count": 238,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "16": {
+          "text": "Improvement in electricity supply",
+          "count": 187,
+          "percentage": 1.0,
+          "valid_percentage": null
+        },
+        "17": {
+          "text": "Improvement in health sector",
+          "count": 239,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "20": {
+          "text": "Improved law and order situation",
+          "count": 196,
+          "percentage": 1.0,
+          "valid_percentage": null
+        },
+        "22": {
+          "text": "Better service delivery",
+          "count": 421,
+          "percentage": 2.1,
+          "valid_percentage": null
+        },
+        "23": {
+          "text": "Modi’s leadership",
+          "count": 411,
+          "percentage": 2.1,
+          "valid_percentage": null
+        },
+        "24": {
+          "text": "Abrogation of Article",
+          "count": 370,
+          "percentage": 290.0,
+          "valid_percentage": null
+        },
+        "96": {
+          "text": "Did not like any work",
+          "count": 2790,
+          "percentage": 14.2,
+          "valid_percentage": null
+        },
+        "97": {
+          "text": "Any other",
+          "count": 512,
+          "percentage": 2.6,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t know/Can’t Say",
+          "count": 2373,
+          "percentage": 12.1,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q11b": {
+      "question_text": "Which is the one work done by the central government in the last five years that you have disliked the most? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Growing unemployment",
+          "count": 4547,
+          "percentage": 23.1,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Increasing poverty",
+          "count": 2209,
+          "percentage": 11.2,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Communalism/ religious conflicts",
+          "count": 1464,
+          "percentage": 7.4,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Growing conflict among communities",
+          "count": 343,
+          "percentage": 1.7,
+          "valid_percentage": null
+        },
+        "06": {
+          "text": "Price rise/ inflation",
+          "count": 4688,
+          "percentage": 23.8,
+          "valid_percentage": null
+        },
+        "07": {
+          "text": "Enacting Citizenship Amendment Act",
+          "count": 191,
+          "percentage": 1.0,
+          "valid_percentage": null
+        },
+        "08": {
+          "text": "Increasing corruption",
+          "count": 631,
+          "percentage": 3.2,
+          "valid_percentage": null
+        },
+        "10": {
+          "text": "Unsatisfactory initiatives/pace of development",
+          "count": 206,
+          "percentage": 1.0,
+          "valid_percentage": null
+        },
+        "17": {
+          "text": "Lack of improvements in agricultural sector",
+          "count": 271,
+          "percentage": 1.4,
+          "valid_percentage": null
+        },
+        "22": {
+          "text": "Abrogation of Article",
+          "count": 370,
+          "percentage": 75.0,
+          "valid_percentage": null
+        },
+        "96": {
+          "text": "Liked every work",
+          "count": 1207,
+          "percentage": 6.1,
+          "valid_percentage": null
+        },
+        "97": {
+          "text": "Any other",
+          "count": 449,
+          "percentage": 2.3,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t know/Can’t Say",
+          "count": 2077,
+          "percentage": 10.6,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q15": {
+      "question_text": "I would now read out a statement. Please tell me whether you agree or disagree with it. Even if it is not liked by the majority, the government must protect the interests of the minorities? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Fully agree",
+          "count": 6687,
+          "percentage": 34.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat agree",
+          "count": 7015,
+          "percentage": 35.7,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Somewhat disagree",
+          "count": 2838,
+          "percentage": 14.4,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Fully disagree",
+          "count": 1100,
+          "percentage": 5.6,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 2024,
+          "percentage": 10.3,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q16": {
+      "question_text": "In whatever financial condition you are placed today, on the whole are you satisfied or dissatisfied with it? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Fully satisfied",
+          "count": 4357,
+          "percentage": 22.2,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat satisfied",
+          "count": 8657,
+          "percentage": 44.0,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Somewhat dissatisfied",
+          "count": 3562,
+          "percentage": 18.1,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Fully dissatisfied",
+          "count": 2059,
+          "percentage": 10.5,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 1027,
+          "percentage": 5.2,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q17": {
+      "question_text": "What mattered to you more while deciding which party to vote for – the work done by central government or the work done by your state government? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Central government",
+          "count": 4324,
+          "percentage": 22.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "State government",
+          "count": 4365,
+          "percentage": 22.2,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Both governments equally",
+          "count": 7889,
+          "percentage": 40.1,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Neither government",
+          "count": 1730,
+          "percentage": 8.8,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Did not respond",
+          "count": 1355,
+          "percentage": 6.9,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q22": {
+      "question_text": "Do you think the government should deposit money in people’s bank accounts rather than give subsidized wheat/rice, gas cylinders etc. at a lower price? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Should deposit money",
+          "count": 4012,
+          "percentage": 20.4,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Give wheat / rice etc",
+          "count": 6138,
+          "percentage": 31.2,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Should do both",
+          "count": 7108,
+          "percentage": 36.1,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Should do neither",
+          "count": 1124,
+          "percentage": 5.7,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Can’t say/ Don’t Know",
+          "count": 1281,
+          "percentage": 6.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q26": {
+      "question_text": "Once leaders are elected, there is no need to have courts and constitutional institutions to check the powers of an elected government. What do you think—there is no need to check powers or it is necessary to have checks?",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "No need to have checks on elected government",
+          "count": 5369,
+          "percentage": 27.3,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Necessary to have checks",
+          "count": 11310,
+          "percentage": 57.5,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 2984,
+          "percentage": 15.2,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q34": {
+      "question_text": "The government should treat minorities in the same way that it treats the majority. Do you agree or disagree with this statement? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Fully agree",
+          "count": 7414,
+          "percentage": 37.7,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat agree",
+          "count": 7136,
+          "percentage": 36.3,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Somewhat disagree",
+          "count": 2614,
+          "percentage": 13.3,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Fully disagree",
+          "count": 796,
+          "percentage": 4.1,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 1703,
+          "percentage": 8.7,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q38": {
+      "question_text": "Giving equal treatment is not enough, the government should give special treatment to Minorities. Do you agree or disagree with this statement? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Fully agree",
+          "count": 4690,
+          "percentage": 23.9,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat agree",
+          "count": 6539,
+          "percentage": 33.3,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Somewhat disagree",
+          "count": 4018,
+          "percentage": 20.4,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Fully disagree",
+          "count": 2057,
+          "percentage": 10.5,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 2359,
+          "percentage": 12.0,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q42": {
+      "question_text": "Do you think that the BJP led NDA government should get another chance? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "02": {
+          "text": "Yes",
+          "count": 9117,
+          "percentage": 46.4,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t know",
+          "count": 2952,
+          "percentage": 15.0,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q43b": {
+      "question_text": "(If 2 in Q42) Why should the BJP led government get another chance? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Governed the country well",
+          "count": 1367,
+          "percentage": 7.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Good policies and welfare schemes",
+          "count": 1019,
+          "percentage": 5.2,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Better for strengthening Indian civilisation",
+          "count": 303,
+          "percentage": 1.5,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Maintaining law and order/national security",
+          "count": 283,
+          "percentage": 1.4,
+          "valid_percentage": null
+        },
+        "06": {
+          "text": "Upliftment of poor, SCs, STs and OBCs",
+          "count": 251,
+          "percentage": 1.3,
+          "valid_percentage": null
+        },
+        "07": {
+          "text": "For the development of the country",
+          "count": 1926,
+          "percentage": 9.8,
+          "valid_percentage": null
+        },
+        "08": {
+          "text": "Due to leadership of Narendra Modi",
+          "count": 1774,
+          "percentage": 9.0,
+          "valid_percentage": null
+        },
+        "09": {
+          "text": "For further economic growth",
+          "count": 604,
+          "percentage": 3.1,
+          "valid_percentage": null
+        },
+        "10": {
+          "text": "Better than the available options",
+          "count": 474,
+          "percentage": 2.4,
+          "valid_percentage": null
+        },
+        "11": {
+          "text": "Removing Article",
+          "count": 370,
+          "percentage": 118.0,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 303,
+          "percentage": 1.5,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not Applicable",
+          "count": 10546,
+          "percentage": 53.6,
+          "valid_percentage": null
+        }
+      }
+    }
+  },
+  "trust_institutions": {
+    "Q13": {
+      "question_text": "Please tell me how much trust you have in the following. Is it a great deal of trust, some trust, not much trust or no trust at all? a: Supreme Court B: Political Parties c: Indian Media d: Election Commission of",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Great deal",
+          "count": 12003,
+          "percentage": 61.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Some trust",
+          "count": 4306,
+          "percentage": 21.9,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Not much",
+          "count": 1196,
+          "percentage": 6.1,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Not at all",
+          "count": 656,
+          "percentage": 3.3,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q25a": {
+      "question_text": "How much trust do you have in Electronic Voting Machines (EVM) – a lot of trust, some trust, no trust at all? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "A lot of trust",
+          "count": 6101,
+          "percentage": 31.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Some trust",
+          "count": 8505,
+          "percentage": 43.3,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "No trust at all",
+          "count": 3275,
+          "percentage": 16.7,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/ Can’t Say",
+          "count": 1782,
+          "percentage": 9.1,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q25b": {
+      "question_text": "Compared to five years ago, do you think your trust in Electronic Voting Machine (EVM) has increased or decreased? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Increased",
+          "count": 6433,
+          "percentage": 32.7,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Decreased",
+          "count": 5911,
+          "percentage": 30.1,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Remained Same",
+          "count": 5529,
+          "percentage": 28.1,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 1789,
+          "percentage": 9.1,
+          "valid_percentage": null
+        }
+      }
+    }
+  },
+  "democratic_values": {
+    "Q7": {
+      "question_text": "People often differ in their views on the characteristics that are essential to democracy. If you have to choose only one of the things that I am going to read, which one would you chose as the most essential characteristics to a democracy?",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Opportunity to change the government through free and fair elections",
+          "count": 8349,
+          "percentage": 42.5,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Freedom to criticize those in power",
+          "count": 2911,
+          "percentage": 14.8,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Equal rights to everyone",
+          "count": 6836,
+          "percentage": 34.8,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 1567,
+          "percentage": 8.0,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q12": {
+      "question_text": "I would now read out a statement. Please tell me whether you agree or disagree with it. In a democracy, the will of the majority community should prevail? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Fully agree",
+          "count": 3692,
+          "percentage": 18.8,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat agree",
+          "count": 6183,
+          "percentage": 31.4,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Somewhat disagree",
+          "count": 3782,
+          "percentage": 19.2,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Fully disagree",
+          "count": 3927,
+          "percentage": 20.0,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 2079,
+          "percentage": 10.6,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q15": {
+      "question_text": "I would now read out a statement. Please tell me whether you agree or disagree with it. Even if it is not liked by the majority, the government must protect the interests of the minorities? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Fully agree",
+          "count": 6687,
+          "percentage": 34.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat agree",
+          "count": 7015,
+          "percentage": 35.7,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Somewhat disagree",
+          "count": 2838,
+          "percentage": 14.4,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Fully disagree",
+          "count": 1100,
+          "percentage": 5.6,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 2024,
+          "percentage": 10.3,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q23": {
+      "question_text": "Some people say that in a democracy people should have the right to oppose a decision taken by the leader. Others say, even if it is a democracy, people should not oppose the decision taken by the leader. What is your opinion on this?",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Can oppose the decision",
+          "count": 12943,
+          "percentage": 65.8,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Not right to oppose the decision",
+          "count": 3807,
+          "percentage": 19.4,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 2913,
+          "percentage": 14.8,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q29": {
+      "question_text": "Some people think that in a democracy, citizens should have the right to ask the leader to do certain things. Others think that it is up to the leader to decide what to do and citizens do not have the right to interfere. What do you think?",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Citizens should have the right",
+          "count": 13146,
+          "percentage": 66.9,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Citizens do not have the right",
+          "count": 3923,
+          "percentage": 19.9,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/ Can’t Say",
+          "count": 2594,
+          "percentage": 13.2,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q30": {
+      "question_text": "Minorities should adopt the customs of the majority. Do you agree or disagree with this statement? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Fully agree",
+          "count": 3916,
+          "percentage": 19.9,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat agree",
+          "count": 5951,
+          "percentage": 30.3,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Somewhat disagree",
+          "count": 3554,
+          "percentage": 18.1,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Fully disagree",
+          "count": 3548,
+          "percentage": 18.0,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 2695,
+          "percentage": 13.7,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q34": {
+      "question_text": "The government should treat minorities in the same way that it treats the majority. Do you agree or disagree with this statement? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Fully agree",
+          "count": 7414,
+          "percentage": 37.7,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat agree",
+          "count": 7136,
+          "percentage": 36.3,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Somewhat disagree",
+          "count": 2614,
+          "percentage": 13.3,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Fully disagree",
+          "count": 796,
+          "percentage": 4.1,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t Know/Can’t Say",
+          "count": 1703,
+          "percentage": 8.7,
+          "valid_percentage": null
+        }
+      }
+    }
+  },
+  "campaign_engagement": {
+    "Q2": {
+      "question_text": "(If option 2 in Q1) When did you decide whom to vote for – on the day of voting, a day or two before voting, during the campaign, after announcement of candidates or even before that? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "On the day of voting",
+          "count": 2591,
+          "percentage": 13.2,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "A day or two before voting",
+          "count": 2465,
+          "percentage": 12.5,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "During the campaign",
+          "count": 3801,
+          "percentage": 19.3,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "After the announcement of candidates",
+          "count": 3809,
+          "percentage": 19.4,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Even before announcement of candidates",
+          "count": 5059,
+          "percentage": 25.7,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 669,
+          "percentage": 3.4,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable",
+          "count": 1270,
+          "percentage": 6.5,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q8a": {
+      "question_text": "Now let us talk about the election campaign during this election. How interested were you in the election campaign this time – a great deal, somewhat or not at all? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Great deal",
+          "count": 5638,
+          "percentage": 28.7,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat",
+          "count": 8343,
+          "percentage": 42.4,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Not at all",
+          "count": 4439,
+          "percentage": 22.6,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 1242,
+          "percentage": 6.3,
+          "valid_percentage": null
+        }
+      }
+    }
+  },
+  "media_consumption": {
+    "Q35": {
+      "question_text": "Please tell how regularly do you do the following – daily, sometimes, rarely or never? Watch news on T.V. Read the newspaper Listen to news on radio Read/watch political material on WhatsApp, Facebook,",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Daily",
+          "count": 8252,
+          "percentage": 42.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Sometimes",
+          "count": 4684,
+          "percentage": 23.8,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Rarely",
+          "count": 2581,
+          "percentage": 13.1,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Never",
+          "count": 2542,
+          "percentage": 12.9,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No Response",
+          "count": 935,
+          "percentage": 4.8,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "No Account",
+          "count": 668,
+          "percentage": 3.4,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q40": {
+      "question_text": "How often do you use the following – many times a day, once or twice a day, some days a week, some days a month, very rarely or never? Facebook Twitter WhatsApp Instagram YouTube N (%) N (%) N (%) N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Daily",
+          "count": 4847,
+          "percentage": 24.7,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Once or twice a day",
+          "count": 2381,
+          "percentage": 12.1,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Some days a week",
+          "count": 1472,
+          "percentage": 7.5,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Some days a month",
+          "count": 942,
+          "percentage": 4.8,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Very rarely",
+          "count": 1077,
+          "percentage": 5.5,
+          "valid_percentage": null
+        },
+        "06": {
+          "text": "Never",
+          "count": 2617,
+          "percentage": 13.3,
+          "valid_percentage": null
+        },
+        "97": {
+          "text": "No account",
+          "count": 4373,
+          "percentage": 22.2,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 1954,
+          "percentage": 9.9,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Q41": {
+      "question_text": "During the last two months, which news channel did you watch the most for election related news? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Doordarshan",
+          "count": 1172,
+          "percentage": 6.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Aaj Tak/India Today/Tez/Tak",
+          "count": 2203,
+          "percentage": 11.2,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Zee",
+          "count": 1222,
+          "percentage": 6.2,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "NDTV",
+          "count": 1072,
+          "percentage": 5.4,
+          "valid_percentage": null
+        },
+        "06": {
+          "text": "ABP",
+          "count": 1562,
+          "percentage": 7.9,
+          "valid_percentage": null
+        },
+        "07": {
+          "text": "Republic",
+          "count": 359,
+          "percentage": 1.8,
+          "valid_percentage": null
+        },
+        "11": {
+          "text": "India TV",
+          "count": 275,
+          "percentage": 1.4,
+          "valid_percentage": null
+        },
+        "13": {
+          "text": "News",
+          "count": 24,
+          "percentage": 392.0,
+          "valid_percentage": null
+        },
+        "20": {
+          "text": "ETV",
+          "count": 370,
+          "percentage": 1.9,
+          "valid_percentage": null
+        },
+        "97": {
+          "text": "Any other news channel not given above (Specify)",
+          "count": 1974,
+          "percentage": 10.0,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Can’t say/ Don’t Know",
+          "count": 1754,
+          "percentage": 8.9,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Did not watch any channel",
+          "count": 4015,
+          "percentage": 20.4,
+          "valid_percentage": null
+        }
+      }
+    }
+  },
+  "demographics": {
+    "Q39": {
+      "question_text": "By allowing corrupt leaders to join the BJP, to what extent has it dented the image of Narendra Modi – a great extent, somewhat, not much, not at all? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "A great extent",
+          "count": 5493,
+          "percentage": 27.9,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Somewhat",
+          "count": 6545,
+          "percentage": 33.3,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Not much",
+          "count": 2388,
+          "percentage": 12.1,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Not at all",
+          "count": 1347,
+          "percentage": 6.9,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "BJP is not taking any corrupt leaders",
+          "count": 429,
+          "percentage": 2.2,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t know/ Can’t Say",
+          "count": 3461,
+          "percentage": 17.6,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Z2": {
+      "question_text": "Gender N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "1": {
+          "text": "Male",
+          "count": 10011,
+          "percentage": 50.9,
+          "valid_percentage": null
+        },
+        "2": {
+          "text": "Female",
+          "count": 9582,
+          "percentage": 48.7,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Z5a": {
+      "question_text": "What is your main occupation? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Higher Professionals",
+          "count": 575,
+          "percentage": 2.9,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Lower Professionals",
+          "count": 714,
+          "percentage": 3.6,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Government Clerical Jobs",
+          "count": 289,
+          "percentage": 1.5,
+          "valid_percentage": null
+        },
+        "07": {
+          "text": "Big and Medium Traders",
+          "count": 517,
+          "percentage": 2.6,
+          "valid_percentage": null
+        },
+        "08": {
+          "text": "Small Trader",
+          "count": 864,
+          "percentage": 4.4,
+          "valid_percentage": null
+        },
+        "09": {
+          "text": "Small/Temporary Business",
+          "count": 668,
+          "percentage": 3.4,
+          "valid_percentage": null
+        },
+        "10": {
+          "text": "Service/Service Area",
+          "count": 397,
+          "percentage": 2.0,
+          "valid_percentage": null
+        },
+        "11": {
+          "text": "Skilled Workersr",
+          "count": 961,
+          "percentage": 4.9,
+          "valid_percentage": null
+        },
+        "12": {
+          "text": "Semi-skilled workers",
+          "count": 394,
+          "percentage": 2.0,
+          "valid_percentage": null
+        },
+        "13": {
+          "text": "Wage labourer (non-agriculture)",
+          "count": 888,
+          "percentage": 4.5,
+          "valid_percentage": null
+        },
+        "14": {
+          "text": "Farmer",
+          "count": 2282,
+          "percentage": 11.6,
+          "valid_percentage": null
+        },
+        "15": {
+          "text": "Agricultural Labourer",
+          "count": 1320,
+          "percentage": 6.7,
+          "valid_percentage": null
+        },
+        "16": {
+          "text": "Dairy/Fish/Poultry/Animal Husbandry work",
+          "count": 231,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "17": {
+          "text": "Student but doing part time job",
+          "count": 235,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "18": {
+          "text": "Housewife/househusband but doing part time job",
+          "count": 1294,
+          "percentage": 6.6,
+          "valid_percentage": null
+        },
+        "19": {
+          "text": "Student",
+          "count": 1063,
+          "percentage": 5.4,
+          "valid_percentage": null
+        },
+        "20": {
+          "text": "Housewife/househusband",
+          "count": 4528,
+          "percentage": 23.0,
+          "valid_percentage": null
+        },
+        "21": {
+          "text": "Unemployed or looking for employment",
+          "count": 782,
+          "percentage": 4.0,
+          "valid_percentage": null
+        },
+        "97": {
+          "text": "Any other",
+          "count": 529,
+          "percentage": 2.7,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Did not tell",
+          "count": 779,
+          "percentage": 4.0,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Z5c": {
+      "question_text": "(If no in Z5a) What is the occupation of the main earner of your household? N (%) Valid (%) Valid",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Higher Professionals",
+          "count": 219,
+          "percentage": 1.1,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Lower Professionals",
+          "count": 443,
+          "percentage": 2.3,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Government Clerical Jobs",
+          "count": 268,
+          "percentage": 1.4,
+          "valid_percentage": null
+        },
+        "07": {
+          "text": "Big and Medium Traders",
+          "count": 490,
+          "percentage": 2.5,
+          "valid_percentage": null
+        },
+        "08": {
+          "text": "Small Trader",
+          "count": 758,
+          "percentage": 3.9,
+          "valid_percentage": null
+        },
+        "09": {
+          "text": "Small/Temporary Business",
+          "count": 571,
+          "percentage": 2.9,
+          "valid_percentage": null
+        },
+        "10": {
+          "text": "Service/Service Area",
+          "count": 267,
+          "percentage": 1.4,
+          "valid_percentage": null
+        },
+        "11": {
+          "text": "Skilled Workersr",
+          "count": 801,
+          "percentage": 4.1,
+          "valid_percentage": null
+        },
+        "12": {
+          "text": "Semi-skilled workers",
+          "count": 230,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "13": {
+          "text": "Wage labourer (non-agriculture)",
+          "count": 715,
+          "percentage": 3.6,
+          "valid_percentage": null
+        },
+        "14": {
+          "text": "Farmer",
+          "count": 2194,
+          "percentage": 11.2,
+          "valid_percentage": null
+        },
+        "15": {
+          "text": "Agricultural Labourer",
+          "count": 868,
+          "percentage": 4.4,
+          "valid_percentage": null
+        },
+        "20": {
+          "text": "Housewife/househusband",
+          "count": 239,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "97": {
+          "text": "Any other",
+          "count": 317,
+          "percentage": 1.6,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Did not tell",
+          "count": 441,
+          "percentage": 2.2,
+          "valid_percentage": null
+        },
+        "99": {
+          "text": "Not applicable",
+          "count": 10044,
+          "percentage": 51.1,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Z7": {
+      "question_text": "What is your Caste/Jaati biradari/tribe name? N (%) 010 Brahmins 911 4.6",
+      "total_responses": 19663,
+      "responses": {
+        "121": {
+          "text": "Marathas",
+          "count": 371,
+          "percentage": 1.9,
+          "valid_percentage": null
+        },
+        "201": {
+          "text": "Thevar",
+          "count": 213,
+          "percentage": 1.1,
+          "valid_percentage": null
+        },
+        "231": {
+          "text": "Vanniyars",
+          "count": 266,
+          "percentage": 1.4,
+          "valid_percentage": null
+        },
+        "265": {
+          "text": "Kshatriya",
+          "count": 229,
+          "percentage": 1.2,
+          "valid_percentage": null
+        },
+        "520": {
+          "text": "Pasi: Pasi, Tarmali",
+          "count": 196,
+          "percentage": 1.0,
+          "valid_percentage": null
+        },
+        "799": {
+          "text": "Muslim No Caste/Other Muslims",
+          "count": 205,
+          "percentage": 1.0,
+          "valid_percentage": null
+        },
+        "995": {
+          "text": "Hindu no caste",
+          "count": 192,
+          "percentage": 1.0,
+          "valid_percentage": null
+        },
+        "998": {
+          "text": "No religion no caste (Only when Respondent says so)",
+          "count": 2960,
+          "percentage": 15.1,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Z8": {
+      "question_text": "And what caste group do you belong to - SC, ST, OBC or General? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Scheduled Caste (SC)",
+          "count": 3323,
+          "percentage": 16.9,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Scheduled Tribe (ST)",
+          "count": 1594,
+          "percentage": 8.1,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Other Backward Caste (OBC)",
+          "count": 7716,
+          "percentage": 39.2,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "General",
+          "count": 5272,
+          "percentage": 26.8,
+          "valid_percentage": null
+        },
+        "97": {
+          "text": "Others",
+          "count": 633,
+          "percentage": 3.2,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "Don’t know",
+          "count": 1124,
+          "percentage": 5.7,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Z9": {
+      "question_text": "Which religion do you belong to? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Hindu",
+          "count": 15737,
+          "percentage": 80.0,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Muslim",
+          "count": 2727,
+          "percentage": 13.9,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Christian",
+          "count": 455,
+          "percentage": 2.3,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Sikh",
+          "count": 382,
+          "percentage": 1.9,
+          "valid_percentage": null
+        }
+      }
+    }
+  },
+  "economic_issues": {
+    "Q27": {
+      "question_text": "As compared to five years ago, how is the economic condition of your household today – would you say it has become much better, better, remained same, become worse or much worse? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "01": {
+          "text": "Much better",
+          "count": 2676,
+          "percentage": 13.6,
+          "valid_percentage": null
+        },
+        "02": {
+          "text": "Better",
+          "count": 5766,
+          "percentage": 29.3,
+          "valid_percentage": null
+        },
+        "03": {
+          "text": "Remained same",
+          "count": 6910,
+          "percentage": 35.1,
+          "valid_percentage": null
+        },
+        "04": {
+          "text": "Worse",
+          "count": 2516,
+          "percentage": 12.8,
+          "valid_percentage": null
+        },
+        "05": {
+          "text": "Much worse",
+          "count": 947,
+          "percentage": 4.8,
+          "valid_percentage": null
+        },
+        "98": {
+          "text": "No response",
+          "count": 848,
+          "percentage": 4.3,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Z11": {
+      "question_text": "In normal circumstances, what is your monthly household expenditure? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "98": {
+          "text": "No answer",
+          "count": 1382,
+          "percentage": 7.0,
+          "valid_percentage": null
+        }
+      }
+    },
+    "Z13": {
+      "question_text": "What’s your monthly household income after putting together the income of all members? N (%)",
+      "total_responses": 19663,
+      "responses": {
+        "98": {
+          "text": "No answer",
+          "count": 1553,
+          "percentage": 7.9,
+          "valid_percentage": null
+        }
+      }
+    }
+  }
+}
