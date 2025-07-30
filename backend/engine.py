@@ -27,74 +27,6 @@ from rag import EnhancedPoliticalRAG
 from crawler import PoliticalIntelligenceCrawler
 
 # Enhanced modules with ultra-tactical professional execution focus (18 slides)
-ROADMAP_MODULES = {
-    "strategic_foundation": {
-        "slides": [1, 2, 3],
-        "headers": {
-            1: "Campaign Strategy & Current Political Positioning",
-            2: "Narrative Framework & Real-Time Messaging Strategy", 
-            3: "Caste Engineering & Social Coalition Architecture"
-        }
-    },
-    # "tactical_execution": {
-    #     "slides": [4, 5, 6],
-    #     "headers": {
-    #         4: "Alliance Management & Seat Sharing Negotiations",
-    #         5: "Regional Warfare Strategy & Ground Campaign Operations",
-    #         6: "Digital Ecosystem & Brand Warfare Strategy"
-    #     }
-    # },
-    # "demographic_warfare": {
-    #     "slides": [7, 8, 9],
-    #     "headers": {
-    #         7: "Women & Youth Vote Strategy",
-    #         8: "Education Issue Reframe & Policy Warfare",
-    #         9: "Symbolic Leadership Actions & Image Management"
-    #     }
-    # },
-    # "communication_operations": {
-    #     "slides": [10, 11, 12],
-    #     "headers": {
-    #         10: "Influencers & Speech Coaching Operations",
-    #         11: "Counter-Narrative Playbook & Opposition Neutralization",
-    #         12: "Media & Content Plan - Information Warfare"
-    #     }
-    # },
-    # "operational_warfare": {
-    #     "slides": [13, 14, 15],
-    #     "headers": {
-    #         13: "Candidate Selection Methodology & Cadre War Machine",
-    #         14: "Manifesto Engineering & Policy Commitment Strategy",
-    #         15: "Command Center Operations & Intelligence Warfare"
-    #     }
-    # },
-    # "victory_framework": {
-    #     "slides": [16, 17, 18],
-    #     "headers": {
-    #         16: "Resource Mobilization & Financial War Chest Strategy",
-    #         17: "Victory Timeline & Phase-wise Battle Plan",
-    #         18: "Victory Metrics & Battle Contingency Operations"
-    #     }
-    # },
-    # "digital_warfare_ecosystem": {
-    #     "slides": [19, 20, 21, 22],
-    #     "headers": {
-    #         19: "Social Media Intelligence & Platform Strategy",
-    #         20: "Influencer Ecosystem & Community Mobilization",
-    #         21: "Viral Content & Hashtag Warfare Strategy",
-    #         22: "Digital Analytics & Social Listening Operations"
-    #     }
-    # },
-    # "micro_targeting_campaigns": {
-    #     "slides": [23, 24, 25, 26],
-    #     "headers": {
-    #         23: "Demographic-Specific Social Campaigns",
-    #         24: "Regional Language & Cultural Content Strategy",
-    #         25: "Opposition Counter-Narrative Digital Operations",
-    #         26: "Crisis Management & Rapid Response Digital Protocols"
-    #     }
-    # }
-}
 
 class OllamaRoadmapEngine:
     def __init__(self,
@@ -161,6 +93,7 @@ class OllamaRoadmapEngine:
             "current_events": False,
             "demographic": False
         }
+
 
     def _setup_finetuned_model(self):
         """Setup the fine-tuned model in Ollama"""
@@ -340,59 +273,39 @@ class OllamaRoadmapEngine:
         conn.commit()
         conn.close()
 
-    def _setup_token_aware_chains(self):
-        """Setup chains with tactical execution focus"""
         
         # Ultra-detailed slide generation template for professional tactical execution
+    
+    def _setup_token_aware_chains(self):
+        """Setup chains with tactical execution focus"""
+    
+    # Slide-specific focused template
         slide_template = """You are a senior political strategist creating a tactical execution roadmap based on CURRENT political intelligence for a professional political campaign.
+
 REAL-TIME INTELLIGENCE BRIEFING:
 {rag_strategic_context}
-TACTICAL REFERENCE (this is something made by a political analyst use the sample text as a reference as building block for your response, do not use it as adata, it is just an example):
+
+TACTICAL REFERENCE (use as reference/building block, not as data, this is what a political analyst made and I am just giving you this to show you how a professional analyst thinks and makes strategies):
 {sample_text}
-MISSION: Create ultra-detailed tactical execution plan for "{header}" - {party}'s {election} campaign {scope} based on CURRENT political climate and SOCIAL MEDIA intelligence.
+
+MISSION: **"{prompt}"**
+
+SLIDE-SPECIFIC FOCUS: This slide is specifically about "{header}" - provide COMPLETE analysis focused ONLY on this topic.
+
 EXECUTION REQUIREMENTS:
-- 1500-2000 words with granular tactical details based on RECENT developments
-- Address CURRENT controversies with specific response strategies
-- Include branded initiatives with memorable names and detailed implementation
-- INCORPORATE social media strategies, influencer collaborations, and hashtag campaigns
-- You can suggest creating specific apps, events, programs, social media campaigns with timelines
-- Respond to LATEST opposition activities with counter-strategies
-- Provide micro-level caste/community strategies with vote-share targets
-- Include SOCIAL MEDIA execution schedules and influencer engagement plans
-- War room operational procedures with roles and responsibilities
-- Risk mitigation with specific contingency triggers
-- Success metrics with precise measurement methods including SOCIAL MEDIA KPIs
-FORMAT STRUCTURE:
-{header}
-Current Political Context & Opportunity Assessment
-[1-2 sentences on current developments and strategic implications]
-Tactical Execution Framework
-[Detailed operational plan with specific branded initiatives including SOCIAL MEDIA campaigns]
-Social Media Strategy Implementation
-[Detailed influencer collaboration, hashtag campaigns, platform-specific strategies]
-Micro-Implementation Strategy
-[Granular execution details with specific roles, costs, timelines, and SOCIAL MEDIA schedules]
-Opposition Counter-Strategy
-[Specific responses to current opposition activities and threats including DIGITAL warfare]
-Community Micro-Targeting
-[Caste/community specific strategies with vote-share projections and SOCIAL MEDIA targeting]
-Daily Implementation Schedule
-[Day-by-day execution plan with milestones including SOCIAL MEDIA calendar]
-War Room Operations & Monitoring
-[Real-time tracking systems and adjustment protocols including SOCIAL MEDIA monitoring]
-Success Metrics & Performance Tracking
-[Specific KPIs with measurement methodology and trigger points including SOCIAL MEDIA analytics]
-Risk Mitigation & Contingency Plans
-[Threat assessment with specific response protocols including SOCIAL MEDIA crisis management]
-[Begin ultra-comprehensive tactical analysis with professional consultant-level detail including comprehensive social media strategy]"""
-        
+- **2000-3000 words** with granular tactical details for THIS SPECIFIC TOPIC
+
+IMPORTANT: Focus ENTIRELY on "{header}".
+
+Begin comprehensive analysis focused exclusively on "{header}":]
+**GIVE IN ENGLISH**
+**DO NOT TELL ME WHAT YOU ARE DOING, JUST GIVE ME THE OUTPUT"""
+    
         self.slide_prompt = PromptTemplate(
             template=slide_template,
-            current_date=datetime.now().strftime("%Y-%m-%d"),
-
             input_variables=[
                 "rag_strategic_context", "sample_text", "header", 
-                "party", "election", "scope", "current_date"
+                "party", "election", "scope", "prompt"
             ]
         )
 
@@ -442,6 +355,117 @@ Risk Mitigation & Contingency Plans
         print(f"🎯 Target: {party} {election} {scope}")
         print(f"🧠 RAG: Enhanced intelligence integration")
         print("=" * 70)
+
+        ROADMAP_MODULES = {
+            "strategic_foundation": {
+                "slides": [1, 2, 3],
+                "headers": {
+                    1: "Campaign Strategy & Current Political Positioning",
+                    2: "Narrative Framework & Real-Time Messaging Strategy", 
+                    3: "Caste Engineering & Social Coalition Architecture"
+                },
+                "prompts": {
+                    1: f"Construct a detailed strategic roadmap for {party}'s {election} campaign in {scope}, analyzing current political positioning, voter sentiment, historical performance, and organizational readiness. Include SWOT analysis, issue landscape, alliance posture, and leadership perception. Contextualize the party's vision with actionable ground-level adjustments.",
+                    2: f"Develop a robust narrative framework and real-time message grid for {party} in the {election} campaign across {scope}. Integrate emotional, cultural, and policy-based messaging, tailored to voter pain points and aspirations. Include branded campaign narratives, daily communication themes, and rapid message deployment mechanisms responding to live developments.",
+                    3: f"Design a caste and community coalition architecture for {party}'s {election} campaign in {scope}, mapping dominant caste clusters, voting patterns, leadership influence, and community grievances. Include social engineering tactics, narrative alignment by caste block, micro-outreach programs, and integration into candidate selection and booth agent networks."
+                }
+            },
+            "tactical_execution": {
+                "slides": [4, 5, 6],
+                "headers": {  
+                    4: "Alliance Management & Seat Sharing Negotiations",
+                    5: "Regional Warfare Strategy & Ground Campaign Operations",
+                    6: "Digital Ecosystem & Brand Warfare Strategy"
+                },
+                "prompts": {
+                    4: f"Formulate a granular alliance management and seat-sharing negotiation plan for {party} in the {election} campaign across {scope}. Address ideological alignment, caste arithmetic, region-wise bargaining leverage, and previous alliance dynamics. Include public messaging for alliance cohesion and conflict mitigation strategy.",
+                    5: f"Design a region-wise campaign warfare strategy for {party} in {scope} during the {election}, integrating ground operations, booth mobilization, regional influencers, logistical planning, and high-frequency visibility events. Emphasize geography-specific voter dynamics and opposition disruption mechanisms.",
+                    6: f"Build a comprehensive digital warfare and brand reinforcement ecosystem for {party} in {scope}, tailored to {election} needs. Include channel-specific strategies (Facebook, WhatsApp, YouTube, Instagram), influencer ecosystems, crisis response cells, and meme content pipelines. Add analytics-driven adaptation cycles."
+                }
+            },
+            "demographic_warfare": {
+                "slides": [7, 8, 9],
+                "headers": {
+                    7: "Women & Youth Vote Strategy",
+                    8: "Education Issue Reframe & Policy Warfare",
+                    9: "Symbolic Leadership Actions & Image Management"
+                },
+                "prompts": {
+                    7: f"Design a high-impact voter engagement strategy focused on women and youth for {party} in the {election} campaign in {scope}. Include branded schemes, emotional outreach, skill and employment promises, and culturally resonant initiatives. Integrate both online and offline activation tactics.",
+                    8: f"Reframe education and employment-related issues to favor {party} in the {election} campaign for {scope}. Include counter-narratives, success stories, and new policy proposals for rural, marginalized, and aspirational voters. Embed education into empowerment, class mobility, and caste upliftment stories.",
+                    9: f"Create a symbolic leadership and image management strategy for {party} in {scope} to shape public perception ahead of the {election}. Propose visual gestures, community-facing appearances, religious/cultural signaling, and legacy narrative construction to emotionally align with target voters."
+                }
+            },
+            "communication_operations": {
+                "slides": [10, 11, 12],
+                "headers": {
+                    10: "Influencers & Speech Coaching Operations",
+                    11: "Counter-Narrative Playbook & Opposition Neutralization",
+                    12: "Media & Content Plan - Information Warfare"
+                },
+                "prompts": {
+                    10: f"Develop an end-to-end influencer deployment and speech enhancement framework for {party}'s {election} campaign in {scope}. Identify local and digital influencers, train candidates with targeted speech templates, and create echo systems that push daily narratives in language voters relate to.",
+                    11: f"Create a comprehensive counter-narrative playbook for {party} in {scope} to neutralize opposition attacks during the {election}. Include mis/disinformation rebuttal flows, comparative performance messaging, fact-based narrative kits, and offensive media strategies to redirect conversations.",
+                    12: f"Devise a detailed media and content distribution framework for {party}'s {election} strategy in {scope}, covering traditional media (TV, newspapers, radio) and digital platforms. Include content themes, frequency scheduling, influencer amplification, and reactive communication for breaking news cycles."
+                }
+            },
+            "operational_warfare": {
+                "slides": [13, 14, 15],
+                "headers": {
+                    13: "Candidate Selection Methodology & Cadre War Machine",
+                    14: "Manifesto Engineering & Policy Commitment Strategy",
+                    15: "Command Center Operations & Intelligence Warfare"
+                },
+                "prompts": {
+                    13: f"Build a candidate selection and cadre mobilization system for {party}'s {election} campaign in {scope}, focusing on hyperlocal representation, loyalty metrics, winnability data, caste balancing, and campaign discipline. Include booth-level performance metrics and volunteer retention playbooks.",
+                    14: f"Engineer a voter-aligned manifesto for {party} in {scope}, with narrative ownership of key issues. Structure policy promises across sectors (education, jobs, security, welfare), tie them to emotional voter identity, and prepare response scripts to opposition manifestos.",
+                    15: f"Design an election intelligence and command center architecture for {party} in {scope} to manage the {election}. Include war room staffing, data visualization tools, crisis cells, and real-time feedback loops for field operations and digital war."
+                }
+            },
+            "victory_framework": {
+                "slides": [16, 17, 18],
+                "headers": {
+                    16: "Resource Mobilization & Financial War Chest Strategy",
+                    17: "Victory Timeline & Phase-wise Battle Plan",
+                    18: "Victory Metrics & Battle Contingency Operations"
+                },
+                "prompts": {
+                    16: f"Plan a financial war chest and resource mobilization strategy for {party}'s {election} campaign in {scope}. Include digital fundraising, corporate donations, volunteer hours, micro-campaigns, and in-kind support pipelines with public transparency tactics.",
+                    17: f"Create a victory-focused timeline and battle plan for {party} in {scope}, breaking the campaign into preparation, activation, acceleration, and conversion phases. Define tactical priorities, deliverables, deadlines, and field force synchronization.",
+                    18: f"Build a victory dashboard and contingency operation system for {party}'s {election} campaign in {scope}, tracking metrics like voter engagement, digital reach, booth agent feedback, and media narrative control. Include pre-emptive scenarios for crises or narrative disruptions."
+                }
+            },
+            "digital_warfare_ecosystem": {
+                "slides": [19, 20, 21, 22],
+                "headers": {
+                    19: "Social Media Intelligence & Platform Strategy",
+                    20: "Influencer Ecosystem & Community Mobilization",
+                    21: "Viral Content & Hashtag Warfare Strategy",
+                    22: "Digital Analytics & Social Listening Operations"
+                },
+                "prompts": {
+                    19: f"Design a platform-specific social media strategy for {party}'s {election} campaign in {scope}, including content formats, follower engagement loops, advertising strategies, and local language adaptations across Facebook, WhatsApp, Instagram, YouTube, and Twitter.",
+                    20: f"Map a robust influencer ecosystem and hyperlocal community mobilization program for {party} in {scope}. Include onboarding process, briefing systems, geo-tagged messaging control, and shared community sentiment dashboards.",
+                    21: f"Generate a viral content production and hashtag warfare blueprint for {party} in {scope}, optimized for emotional virality, misinformation counters, and challenger campaigns. Include video hooks, influencer amplification, and meme calendar planning.",
+                    22: f"Build an integrated digital analytics and social listening dashboard for {party} in {scope}, combining keyword trends, voter sentiment, feedback loops, and predictive alert systems to guide the {election} communication in real time."
+                }
+            },
+            "micro_targeting_campaigns": {
+                "slides": [23, 24, 25, 26],
+                "headers": {
+                    23: "Demographic-Specific Social Campaigns",
+                    24: "Regional Language & Cultural Content Strategy",
+                    25: "Opposition Counter-Narrative Digital Operations",
+                    26: "Crisis Management & Rapid Response Digital Protocols"
+                },
+                "prompts": {
+                    23: f"Develop micro-targeted social media and outreach campaigns for {party}'s {election} strategy in {scope}, segmented by age, caste, gender, urban-rural, and occupational identity. Include platform selection, influencer matching, and call-to-action alignment.",
+                    24: f"Create a regional language and cultural identity content strategy for {party} in {scope}, leveraging folklore, religious events, festivals, and native idioms to foster emotional proximity and authenticity.",
+                    25: f"Build a digital counter-offensive strategy for {party} in {scope} to handle opposition digital warfare during the {election}. Include misinfo rebuttals, parody content, fact-check blasts, and creator mobilization.",
+                    26: f"Design a real-time digital crisis management and rapid response protocol for {party}'s {election} campaign in {scope}, integrating influencer firewalls, live rebuttals, legal buffers, and narrative flip strategies."
+                }
+            }
+        }
         
         # PHASE 1: Collect real-time crawler data
         print("📡 Collecting real-time political intelligence...")
@@ -467,12 +491,13 @@ Risk Mitigation & Contingency Plans
             
             for slide_num in module_info["slides"]:
                 header = module_info["headers"][slide_num]
+                prompt = module_info["prompts"][slide_num]
+                print(prompt)
                 sample = self.sample_slides.get(slide_num, "No sample available")
                 
                 print(f"   📝 Slide {slide_num}: {header}")
                 
                 try:
-                    strategy_query = f"{header} for {party} for 2025 election {state} current political strategy campaign intelligence"
                     data_sources = {
                         "survey": "./data/political_survey_database.json",
                         "party_data": "./data/party_profiles.json",
@@ -481,7 +506,7 @@ Risk Mitigation & Contingency Plans
                     rag = EnhancedPoliticalRAG(data_sources=data_sources)
                     session_id = rag.ingest_crawler_data(crawler_data, party, election, state)
                     rag_context = rag.search_real_time_intelligence(
-                        f"{party} recent developments ground sentiment", top_k=7
+                        f"{party} recent developments ground sentiment", top_k=10
                     )
 
                     self.slide_prompt = self.slide_prompt.partial(
@@ -499,6 +524,7 @@ Risk Mitigation & Contingency Plans
                         "rag_strategic_context": rag_context,  # Increased context window
                         "sample_text": sample,
                         "header": header,
+                        "prompt": prompt,
                         "party": party,
                         "election": election,
                         "scope": scope
@@ -518,14 +544,14 @@ Risk Mitigation & Contingency Plans
                     
                     tokens_used = self._count_tokens(slide_content)
                     total_tokens_used += tokens_used
-                    
+
                     # Log generation
                     state_name = state if state else (scope.split()[-1] if 'in' in scope else None)
                     self._log_generation(party, election, state_name, module_name, 
                                        slide_num, tokens_used, "Success")
-                    
-                    print(f"   ✅ Generated ({tokens_used} tokens, {len(rag_context)} context chars)")
-                    
+
+                    print(f"   ✅ Generated ({tokens_used} tokens)")
+
                 except Exception as e:
                     error_msg = f"Generation failed: {str(e)[:300]}"
                     roadmap[module_name][slide_num] = {
@@ -540,7 +566,7 @@ Risk Mitigation & Contingency Plans
                     self._log_generation(party, election, state_name, module_name, 
                                        slide_num, 0, "Failed")
                     
-                    print(f"   ❌ Failed: {str(e)[:100]}")
+                    print(f"   ❌ Failed: {str(e)}")
         
         generation_end = time.time()
         
@@ -561,7 +587,7 @@ Risk Mitigation & Contingency Plans
             "total_processing_time": f"{total_time:.2f}s",
             "data_collection_method": "Comprehensive Crawler",
             "slide_generation_method": "Enhanced RAG Sequential",
-            "rag_integration": f"{rag_context}",
+            "rag_integration": "full",
             "rag_session_id": session_id,
             "rag_documents_total": rag_stats['total_documents'],
             "rag_realtime_categories": len(rag_stats['crawler_categories']),

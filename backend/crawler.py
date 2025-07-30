@@ -293,6 +293,7 @@ class SocialMediaAnalyzer:
             f"political bloggers {state or 'India'} {party} analysis"
         ]
         
+        print("Discovering entities...")
         influencers = self._discover_entities(queries, self._extract_influencer_info)
         
         return {
@@ -355,9 +356,9 @@ class SocialMediaAnalyzer:
         entities = {}
         
         for query in queries:
-            results = self.search_engine.search(query, num_results=3)
-            
+            results = self.search_engine.search(query, num_results=5)
             for result in results:
+                
                 text = f"{result.get('title', '')} {result.get('body', '')}"
                 extracted = extractor_func(text)
                 
@@ -498,6 +499,7 @@ class PoliticalIntelligenceCrawler:
                 try:
                     result = future.result(timeout=30)
                     intelligence_data[category] = result
+                        
                     print(f"   ✅ {category.replace('_', ' ').title()}: {len(result)} chars")
                 except Exception as e:
                     intelligence_data[category] = f"Intelligence collection failed: {str(e)[:100]}"
@@ -537,15 +539,53 @@ class PoliticalIntelligenceCrawler:
         
         elif category == "social_campaigns":
             # Combine all social media intelligence for campaign generation
+            print("Analysing influencers")
             influencers = self.social_analyzer.analyze_influencers(party, state)
+            print("Analysing hashtags")
             hashtags = self.social_analyzer.analyze_hashtags(party, state)
+            print("Analysing demographics")
             demographics = self.social_analyzer.analyze_demographics(party, state)
             
             return self._format_campaign_report(influencers, hashtags, demographics, party, state)
         
+        elif category == "social_media_strategy":
+            # ADD THIS SECTION - it was missing!
+            print(f"   🔍 Analyzing social media strategy for {party} in {state or 'India'}...")
+            
+            current_year = datetime.now().strftime("%Y")
+            social_strategy_queries = [
+                f"{party} social media campaign strategy {state or 'India'} {current_year}",
+                f"{party} digital marketing political strategy {current_year}",
+                f"{party} Facebook Instagram Twitter campaign {state or 'India'} {current_year}",
+                f"{party} viral content strategy political campaigns {current_year}",
+                f"{party} online voter engagement tactics {state or 'India'} {current_year}",
+                f"{party} social media budget allocation {current_year}",
+                f"{party} digital campaign success metrics {state or 'India'}",
+                f"{party} social media team strategy coordination {current_year}"
+            ]
+            
+            return self._collect_standard_intelligence(category, social_strategy_queries, party, state)
+        
+        elif category == "platform_analytics":
+            print(f"   🔍 Analyzing platform analytics for {party} in {state or 'India'}...")
+            
+            current_year = datetime.now().strftime("%Y")
+            platform_queries = [
+                f"{party} Facebook page analytics engagement {state or 'India'} {current_year}",
+                f"{party} Twitter account metrics followers engagement {current_year}",
+                f"{party} Instagram political content performance {state or 'India'}",
+                f"{party} YouTube channel political videos analytics {current_year}",
+                f"{party} WhatsApp campaign reach metrics {state or 'India'}",
+                f"{party} social media advertising spend analysis {current_year}",
+                f"{party} cross-platform campaign performance {state or 'India'}"
+            ]
+            
+            return self._collect_standard_intelligence(category, platform_queries, party, state)
+        
         else:
-            # Default social media analysis
-            return self._collect_standard_intelligence(category, [], party, state)
+            # Fallback for any other social media categories
+            print(f"   ⚠️ Unknown social media category: {category}")
+            return f"Social media analysis for {category} - monitoring for insights."
     
     def _collect_regional_intelligence(self, party: str, state: str) -> str:
         """Collect regional intelligence with dynamic issue discovery"""
@@ -944,11 +984,11 @@ class PoliticalIntelligenceCrawler:
                 f"emerging media platforms {party} {state or 'India'} presence {current_year}"
             ],
             "social_media_strategy": [
-                f"social media strategy {party} {state or 'India'} effectiveness {current_year}",
-                f"digital campaign success {party} {state or 'India'} case studies",
-                f"social media reach {party} {state or 'India'} engagement metrics",
-                f"platform specific strategy {party} Twitter Facebook Instagram",
-                f"viral political content {party} {state or 'India'} analysis"
+                f"Analysis of {party}'s social media campaign effectiveness in {state or 'India'} {current_year}",
+                f"Detailed case studies on successful digital political campaigns by {party} in {state or 'India'}",
+                f"Comprehensive metrics of social media reach and engagement for {party} in {state or 'India'} {current_year}",
+                f"{party}'s platform-specific political strategies on Twitter, Facebook, and Instagram in {state or 'India'}",
+                f"In-depth analysis of viral political content created by {party} in {state or 'India'} and its impact"
             ],
             "influencer_intelligence": [
                 f"political influencers {state or 'India'} supporting {party} {current_year}",
@@ -1163,156 +1203,6 @@ def main():
         print(f"{'='*60}")
         print(content[:500] + "..." if len(content) > 500 else content)
 
-
-    def collect_comprehensive_data(self, party: str, election: str, state: str = None) -> Dict:
-        """Comprehensive real-time political intelligence collection with survey integration"""
-        print("🔍 COMPREHENSIVE POLITICAL INTELLIGENCE COLLECTION")
-        print("=" * 60)
-        
-        current_year = datetime.now().strftime("%Y")
-        current_month = datetime.now().strftime("%B %Y")
-        print(f"📅 Current Year: {current_year}, Month: {current_month}")
-        print(f"🎯 Target: {party} | Election: {election} | State: {state or 'National'}")
-        
-        # Comprehensive intelligence categories for parallel processing
-        intelligence_categories = {
-            "recent_developments": [
-                f"{party} latest announcements declarations {current_month}",
-                f"{party} recent policy changes {state or 'India'} {current_year}",
-                f"{party} leadership statements {state or 'India'} latest news",
-                f"{party} new schemes launched {current_year}",
-                f"{party} alliance updates coalition changes {current_year}"
-            ],
-            "current_controversies": [
-                f"{party} recent controversies issues {state or 'India'} {current_year}",
-                f"{party} opposition attacks criticism latest",
-                f"{party} policy backlash public reaction {current_year}",
-                f"protests against {party} {state or 'India'} recent",
-                f"{party} damage control recent statements"
-            ],
-            "electoral_dynamics": [
-                f"{election} election {state or 'India'} latest updates {current_year}",
-                f"candidate selection {party} {state or 'India'} {current_year}",
-                f"seat sharing negotiations {party} latest news",
-                f"{election} election dates schedule {state or 'India'} {current_year}",
-                f"polling predictions {party} {state or 'India'} latest"
-            ],
-            "policy_announcements": [
-                f"{party} manifesto promises {state or 'India'} {current_year}",
-                f"{party} budget announcements schemes {current_year}",
-                f"{party} welfare programs launched {state or 'India'} recent",
-                f"{party} economic policy changes {current_year}",
-                f"{party} social policy initiatives {current_year}"
-            ],
-            "ground_sentiment": [
-                f"public opinion {party} {state or 'India'} latest surveys",
-                f"voter sentiment {party} {state or 'India'} recent polls",
-                f"caste community response {party} {state or 'India'} {current_year}",
-                f"youth opinion {party} {state or 'India'} recent feedback",
-                f"rural urban divide {party} {state or 'India'} current trends"
-            ],
-            "regional_issues": self._get_comprehensive_regional_queries(state, party, current_year),
-            "opposition_activities": [
-                f"opposition parties strategy against {party} {state or 'India'} {current_year}",
-                f"rival candidates {party} {state or 'India'} latest announcements",
-                f"opposition alliance formation {state or 'India'} {current_year}",
-                f"attack campaigns against {party} recent examples",
-                f"opposition policy alternatives {party} {current_year}"
-            ],
-            "demographic_intelligence": [
-                f"women voters {party} {state or 'India'} trends {current_year}",
-                f"youth voting patterns {party} {state or 'India'} latest",
-                f"first time voters {party} appeal {current_year}",
-                f"urban women professionals {party} support {current_year}",
-                f"college students political preferences {state or 'India'} {current_year}"
-            ],
-            "education_sentiment": [
-                f"education policy criticism {party} {state or 'India'} {current_year}",
-                f"teacher protests {party} response {state or 'India'} recent",
-                f"student issues {party} stance {current_year}",
-                f"education budget {party} promises {state or 'India'} {current_year}",
-                f"exam reforms {party} position latest"
-            ],
-            "media_landscape": [
-                f"media coverage {party} {state or 'India'} bias analysis {current_year}",
-                f"social media influencers {party} {state or 'India'} support",
-                f"news channel coverage {party} recent trends",
-                f"digital media strategy {party} effectiveness {current_year}",
-                f"content viral trends {party} {state or 'India'} analysis",
-                f"emerging media platforms {party} {state or 'India'} presence {current_year}"
-            ],
-            # Social media categories handled by specialized analyzer
-            "social_media_strategy": [],
-            "influencer_intelligence": [],
-            "hashtag_trends": [],
-            "target_audience_analysis": [],
-            "social_campaigns": [],
-            "platform_analytics": []
-        }
-        
-        print(f"🚀 Parallel processing {len(intelligence_categories)} intelligence categories")
-        
-        # Execute comprehensive intelligence collection
-        start_time = time.time()
-        data = self.collect_intelligence(intelligence_categories, party, state)
-        end_time = time.time()
-        
-        print(f"✅ Intelligence collection completed in {end_time - start_time:.2f} seconds")
-        
-        # Survey data integration (if available)
-        if hasattr(self, 'rag_enabled') and getattr(self, 'rag_enabled', False):
-            data = self._integrate_survey_intelligence(data, party, state)
-        
-        return data
-    
-    def _get_comprehensive_regional_queries(self, state: str, party: str, current_year: str) -> List[str]:
-        """Generate comprehensive regional intelligence queries"""
-        if not state:
-            return [
-                f"national political issues {party} {current_year}",
-                f"pan-India concerns {party} latest",
-                f"central government policies impact {party} {current_year}"
-            ]
-        
-        # Dynamic regional issue discovery
-        discovery_queries = [
-            f"{state} political issues trending {current_year}",
-            f"{state} current political controversies {current_year}",
-            f"{state} election issues latest news",
-            f"{state} policy debates {current_year}",
-            f"{state} government criticism recent"
-        ]
-        
-        # Discover current issues
-        current_issues = self._discover_regional_issues(state, discovery_queries)
-        
-        # Generate comprehensive regional queries
-        regional_queries = []
-        
-        # Issue-based queries
-        for issue in current_issues[:6]:
-            regional_queries.extend([
-                f"{issue} {state} {party} position stance {current_year}",
-                f"{issue} {state} {party} response latest",
-                f"{party} {issue} {state} policy promises"
-            ])
-        
-        # Standard regional queries
-        standard_regional = [
-            f"{state} local governance issues {party} criticism {current_year}",
-            f"{state} development projects {party} stance latest",
-            f"{state} cultural political issues {party} response {current_year}",
-            f"{state} economic concerns {party} solutions",
-            f"{state} social issues {party} outreach programs {current_year}",
-            f"{state} infrastructure problems {party} promises",
-            f"{state} law and order {party} criticism latest",
-            f"{state} employment issues {party} job promises {current_year}"
-        ]
-        
-        regional_queries.extend(standard_regional)
-        return regional_queries[:12]  # Limit for performance
-    
-    def _integrate_survey_intelligence(self, data: Dict, party: str, state: str) -> Dict:
         """Integrate survey data intelligence if RAG system is available"""
         print("📊 Integrating survey data intelligence...")
         
