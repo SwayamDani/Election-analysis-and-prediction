@@ -28,6 +28,7 @@ class RoadmapResponse(BaseModel):
     status: str
     message: str
     output_file: Optional[str] = None
+    roadmap_data: Optional[dict] = None
     generation_summary: Optional[dict] = None
     error: Optional[str] = None
 
@@ -67,7 +68,16 @@ async def generate_roadmap(request: RoadmapRequest):
         
         # Generate output filename with today's date
         today = datetime.now().strftime("%Y%m%d")
-        output_file = f"output/{request.party}_{today}_roadmap.txt"
+        time = datetime.now().strftime("%H%M%S")
+        
+        # Sanitize party name for filename (remove/replace invalid characters)
+        import re
+        party_safe = re.sub(r'[<>:"/\\|?*()[\]]', '_', request.party)  # Replace invalid chars
+        party_safe = re.sub(r'[_\s]+', '_', party_safe)  # Replace multiple spaces/underscores with single underscore
+        party_safe = party_safe.strip('_').lower()  # Remove leading/trailing underscores and convert to lowercase
+        
+        output_file = f"output/{party_safe}_{today}_{time}_roadmap.txt"
+        print(f"📄 Output file: {output_file}")
         
         # Ensure output directory exists
         os.makedirs("output", exist_ok=True)
@@ -118,6 +128,7 @@ async def generate_roadmap(request: RoadmapRequest):
             status="success",
             message=f"Roadmap generated successfully for {request.party} {request.election}",
             output_file=output_file,
+            roadmap_data=roadmap,
             generation_summary=generation_summary
         )
         

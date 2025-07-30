@@ -31,7 +31,6 @@ app.get('/api/parties', async (req, res) => {
   try {
     console.log('Fetching parties from collection: parties');
     const parties = await db.collection('parties_data').find({}).toArray();
-    console.log('Parties found:', parties);
     res.json(parties);
   } catch (error) {
     console.error('Error fetching parties:', error);
@@ -44,7 +43,6 @@ app.get('/api/states', async (req, res) => {
   try {
     console.log('Fetching states from collection: states');
     const states = await db.collection('states').find({}).toArray();
-    console.log('States found:', states);
     res.json(states);
   } catch (error) {
     console.error('Error fetching states:', error);

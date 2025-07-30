@@ -33,7 +33,7 @@ class OllamaRoadmapEngine:
                  model_name: str = "political-llama-3.1-8b",
                  sample_file: str = None,
                  temperature: float = 0.7,
-                 db_path: str = "data/political_data.db",
+                 db_path: str = "database/enhanced_rag_analytics.db",
                  base_url: str = "http://localhost:11434",
                  finetuned_model_path: str = "political-llama-3.1-8b-working"):
         
@@ -93,7 +93,6 @@ class OllamaRoadmapEngine:
             "current_events": False,
             "demographic": False
         }
-
 
     def _setup_finetuned_model(self):
         """Setup the fine-tuned model in Ollama"""
@@ -224,10 +223,15 @@ class OllamaRoadmapEngine:
 
     def _setup_database(self):
         """Create lightweight political database"""
+        # Ensure the database directory exists
+        db_dir = os.path.dirname(self.db_path)
+        if db_dir and not os.path.exists(db_dir):
+            os.makedirs(db_dir, exist_ok=True)
+            print(f"📁 Created database directory: {db_dir}")
+        
         conn = sqlite3.connect(self.db_path)
         cursor = conn.cursor()
         
-        # Simplified tables for token efficiency
         cursor.execute('''
             CREATE TABLE IF NOT EXISTS analysis_cache (
                 id INTEGER PRIMARY KEY,
@@ -254,7 +258,6 @@ class OllamaRoadmapEngine:
             )
         ''')
         
-        # Social media analytics tracking table
         cursor.execute('''
             CREATE TABLE IF NOT EXISTS social_media_analytics (
                 id INTEGER PRIMARY KEY,
@@ -272,9 +275,6 @@ class OllamaRoadmapEngine:
         
         conn.commit()
         conn.close()
-
-        
-        # Ultra-detailed slide generation template for professional tactical execution
     
     def _setup_token_aware_chains(self):
         """Setup chains with tactical execution focus"""

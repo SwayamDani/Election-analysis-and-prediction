@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import './ElectionForm.css';
+import StrategyDisplay from './StrategyDisplay';
 
 const ElectionForm = () => {
   // State management
@@ -13,6 +14,8 @@ const ElectionForm = () => {
   });
   const [loading, setLoading] = useState(true); // Start with loading true
   const [error, setError] = useState(null);
+  const [showStrategy, setShowStrategy] = useState(false);
+  const [strategyData, setStrategyData] = useState(null);
 
   // Fetch both parties and states data on component mount
   useEffect(() => {
@@ -77,43 +80,80 @@ const ElectionForm = () => {
       // Prepare the data payload
       const payload = {
         party: formData.partyName,
+        election: formData.electionType === 'loksabha' ? 'loksabha' : 'vidhansabha'
       };
 
-      if (formData.electionType === 'lok sabha') {
-        payload.election = 'loksabha';
-      } 
-      else if (formData.electionType === 'vidhan sabha') {
-        payload.election = 'vidhansabha';
-      }
-      
-      // Add state only if election type is vidhan sabha
-      if (formData.electionType === 'vidhan sabha') {
-        payload.election = 'vidhansabha';
+      // Add state for vidhansabha, or 'India' for loksabha
+      if (formData.electionType === 'loksabha') {
+        payload.state = 'India';
+      } else if (formData.electionType === 'vidhan sabha') {
         payload.state = formData.state;
       }
       
       console.log('Sending payload to API:', payload);
       
-      // Send POST request to the specified endpoint
+      // Show strategy page immediately
+      setShowStrategy(true);
+      setStrategyData(null); // Reset strategy data
+      
+      // Send POST request to the specified endpoint with timeout
       const response = await axios.post('http://localhost:8000/prompt', payload, {
         headers: {
           'Content-Type': 'application/json'
-        }
+        },
+        timeout: 300000, // 5 minutes timeout
+        maxContentLength: Infinity,
+        maxBodyLength: Infinity
       });
       
       console.log('API Response:', response.data);
-      alert('Form submitted successfully! Check console for response.');
+      setStrategyData(response.data);
       
     } catch (error) {
       console.error('Error submitting form:', error);
-      alert('Error submitting form. Please check the console for details.');
+      
+      let errorMessage = 'Unknown error occurred';
+      
+      if (error.code === 'ECONNREFUSED') {
+        errorMessage = 'Cannot connect to the strategy generation server. Please ensure the backend server is running on http://localhost:8000';
+      } else if (error.code === 'ECONNABORTED') {
+        errorMessage = 'Request timeout. The strategy generation is taking longer than expected. Please try again.';
+      } else if (error.response) {
+        // Server responded with error status
+        errorMessage = `Server error: ${error.response.status} - ${error.response.data?.message || error.response.statusText}`;
+      } else if (error.request) {
+        // Request was made but no response received
+        errorMessage = 'No response from server. Please check if the backend server is running and accessible.';
+      } else {
+        errorMessage = error.message;
+      }
+      
+      setStrategyData({
+        status: 'error',
+        message: 'Failed to generate strategy',
+        error: errorMessage
+      });
     }
   };
 
+  // Handle back to form
+  const handleBackToForm = () => {
+    setShowStrategy(false);
+    setStrategyData(null);
+  };
+
   return (
-    <div className="election-form-container">
-      <div className="election-form">
-        <h2>Election Form</h2>
+    <>
+      {showStrategy ? (
+        <StrategyDisplay 
+          strategyData={strategyData}
+          formData={formData}
+          onBack={handleBackToForm}
+        />
+      ) : (
+        <div className="election-form-container">
+          <div className="election-form">
+            <h2>Election Form</h2>
         
         {/* Loading Screen */}
         {loading ? (
@@ -162,12 +202,12 @@ const ElectionForm = () => {
                 >
                   <option value="">Select election type</option>
                   <option value="loksabha">Lok Sabha</option>
-                  <option value="vidhan sabha">Vidhan Sabha</option>
+                  <option value="vidhansabha">Vidhan Sabha</option>
                 </select>
               </div>
 
               {/* State Dropdown (only shown for Vidhan Sabha) */}
-              {formData.electionType === 'vidhan sabha' && (
+              {formData.electionType === 'vidhansabha' && (
                 <div className="form-group">
                   <label htmlFor="state">State:</label>
                   <select
@@ -209,8 +249,10 @@ const ElectionForm = () => {
             </div>
           </>
         )}
-      </div>
-    </div>
+          </div>
+        </div>
+      )}
+    </>
   );
 };
 

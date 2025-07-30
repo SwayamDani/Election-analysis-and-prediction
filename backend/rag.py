@@ -19,8 +19,8 @@ import uuid
 
 class EnhancedPoliticalRAG:
     """Enhanced RAG system that properly processes crawler data and extracts meaningful intelligence"""
-    
-    def __init__(self, data_sources: Dict[str, str], db_path: str = "political_data.db"):
+
+    def __init__(self, data_sources: Dict[str, str], db_path: str = "database/enhanced_rag_analytics.db"):
         print("🏗️ Initializing Enhanced Political RAG with CRAWLER-OPTIMIZED Intelligence Extraction...")
         
         self.encoder = SentenceTransformer('all-MiniLM-L6-v2')
